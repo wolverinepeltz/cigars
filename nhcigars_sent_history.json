@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 3172
+    "last_examined": 3173
   },
   "https://nhcigars.com/product/3-leaf-cigar-sampler/": {
     "price": 112.99,
@@ -67,6 +67,11 @@
     "discount": 39.6,
     "active": true
   },
+  "https://nhcigars.com/product/aganorsa-leaf-validacion-habano-toro/": {
+    "price": 138.99,
+    "discount": 40.9,
+    "active": true
+  },
   "https://nhcigars.com/product/aganorsa-supreme-leaf-international-robusto/": {
     "price": 115.99,
     "discount": 43.4,
@@ -80,6 +85,11 @@
   "https://nhcigars.com/product/aganorsa-supreme-leaf-sampler-box-of-10/": {
     "price": 149.99,
     "discount": 40.0,
+    "active": true
+  },
+  "https://nhcigars.com/product/aganorsa-validacion-connecticut-gran-toro/": {
+    "price": 148.99,
+    "discount": 39.2,
     "active": true
   },
   "https://nhcigars.com/product/aganorsa-validacion-connecticut-toro/": {
@@ -105,6 +115,11 @@
   "https://nhcigars.com/product/alec-bradley-tempus-quadrum-5-5-x-55-box-of-10/": {
     "price": 92.99,
     "discount": 46.9,
+    "active": true
+  },
+  "https://nhcigars.com/product/alec-bradley-texas-lancero/": {
+    "price": 119.99,
+    "discount": 35.1,
     "active": true
   },
   "https://nhcigars.com/product/altadis-iconic-brand-assortment-sampler/": {
@@ -770,7 +785,7 @@
   "https://nhcigars.com/product/fonseca-by-my-father-petite-corona-4-2-x-40-box-of-20/": {
     "price": 139.99,
     "discount": 42.9,
-    "active": true
+    "active": false
   },
   "https://nhcigars.com/product/gran-habano-1-connecticut-gran-robusto-6-0-x-54-box-of-20/": {
     "price": 147.99,
@@ -1265,7 +1280,7 @@
   "https://nhcigars.com/product/new-world-connecticut-by-aj-fernandez-robusto-5-0-x-50-box-of-20/": {
     "price": 148.99,
     "discount": 36.6,
-    "active": true
+    "active": false
   },
   "https://nhcigars.com/product/oliva-135th-perfecto-cigars/": {
     "price": 139.99,
@@ -2040,6 +2055,11 @@
   "https://nhcigars.com/product/plasencia-alma-del-fuego-sampler/": {
     "price": 45.99,
     "discount": 51.6,
+    "active": true
+  },
+  "https://nhcigars.com/product/plasencia-reserva-original-nestico-4-5-x-36-box-of-25/": {
+    "price": 132.99,
+    "discount": 38.1,
     "active": true
   },
   "https://nhcigars.com/product/plasencia-reserva-original-robusto-4-7-x-52-box-of-10/": {
