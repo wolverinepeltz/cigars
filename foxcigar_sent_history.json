@@ -600,7 +600,7 @@
   "https://foxcigar.com/shop/cigars/sencillo-platinum-double-robusto/?attribute_pa_cigar-count=25ct-box": {
     "price": 127.19,
     "discount": 50.0,
-    "active": false
+    "active": true
   },
   "https://foxcigar.com/shop/cigars/sencillo-platinum-double-robusto/?attribute_pa_cigar-count=5-pack": {
     "price": 25.44,
@@ -615,7 +615,7 @@
   "https://foxcigar.com/shop/cigars/sencillo-platinum-gran-toro-56-2/?attribute_pa_cigar-count=25ct-box": {
     "price": 128.13,
     "discount": 50.0,
-    "active": false
+    "active": true
   },
   "https://foxcigar.com/shop/cigars/sencillo-platinum-gran-toro-56-2/?attribute_pa_cigar-count=5-pack": {
     "price": 25.63,
@@ -650,7 +650,7 @@
   "https://foxcigar.com/shop/cigars/sencillo-platinum-robusto-2/?attribute_pa_cigar-count=5-pack": {
     "price": 22.38,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/sencillo-platinum-robusto-2/?attribute_pa_cigar-count=single": {
     "price": 4.48,
