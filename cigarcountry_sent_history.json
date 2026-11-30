@@ -15,7 +15,7 @@
   "https://cigarcountry.com/product/crowned-heads-four-kicks-capa-especial-sublime/?attribute_pa_size=box-of-24": {
     "price": 130.95,
     "discount": 50.2,
-    "active": true
+    "active": false
   },
   "https://cigarcountry.com/product/dominican-master-sampler-cigar-country/?attribute_pa_size=box-of-10": {
     "price": 64.95,
@@ -80,7 +80,7 @@
   "https://cigarcountry.com/product/don-pepin-garcia-original-toro-gordo-2/?attribute_pa_size=box-of-20": {
     "price": 129.95,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://cigarcountry.com/product/h-upmann-1844-classic-corona/?attribute_pa_size=pack-of-25": {
     "price": 144.95,
