@@ -435,7 +435,7 @@
   "https://foxcigar.com/shop/cigars/oliva-serie-v-club-20-2/?attribute_pa_cigar-count=5ct-sleeve": {
     "price": 60.63,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/oliva-serie-v-maduro-especial-double-robusto-2/?attribute_pa_cigar-count=10ct-box": {
     "price": 66.36,
