@@ -350,7 +350,7 @@
   "https://www.smokeinn.com/La-Sirena-The-Prince-Robusto-5-Pack-SKU34336211.html": {
     "price": 27.0,
     "discount": 49,
-    "active": true
+    "active": false
   },
   "https://www.smokeinn.com/La-Sirena-Trident-Churchill-5-Pack-SKU343362211.html": {
     "price": 31.0,
@@ -625,6 +625,6 @@
   "https://www.smokeinn.com/Tatuaje-Nuevitas-Jibaro-No.-1-5-Pack.html": {
     "price": 28.5,
     "discount": 40,
-    "active": true
+    "active": false
   }
 }
