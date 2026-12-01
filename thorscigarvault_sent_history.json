@@ -1,5 +1,15 @@
 {
   "_meta": {
-    "last_examined": 292
+    "last_examined": 287
+  },
+  "https://thorscigarvault.com/product/aganorsa-leaf-sampler-2/": {
+    "price": 31.03,
+    "discount": 37.0,
+    "active": true
+  },
+  "https://thorscigarvault.com/product/guardian-of-the-farm-sampler/": {
+    "price": 23.13,
+    "discount": 32.0,
+    "active": true
   }
 }
