@@ -730,7 +730,7 @@
   "https://nhcigars.com/product/esteban-carreras-chupacabra-tin/": {
     "price": 22.99,
     "discount": 34.3,
-    "active": true
+    "active": false
   },
   "https://nhcigars.com/product/esteban-carreras-dictators-hand-tin/": {
     "price": 22.99,
@@ -1785,7 +1785,7 @@
   "https://nhcigars.com/product/padron-1926-anniversary-series-sampler-maduro/": {
     "price": 119.99,
     "discount": 44.2,
-    "active": true
+    "active": false
   },
   "https://nhcigars.com/product/padron-1926-no-6-maduro-single-cigar/": {
     "price": 20.99,
@@ -2055,7 +2055,7 @@
   "https://nhcigars.com/product/plasencia-alma-del-fuego-sampler/": {
     "price": 45.99,
     "discount": 51.6,
-    "active": true
+    "active": false
   },
   "https://nhcigars.com/product/plasencia-reserva-original-nestico-4-5-x-36-box-of-25/": {
     "price": 132.99,
