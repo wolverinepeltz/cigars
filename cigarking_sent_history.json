@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 5332
+    "last_examined": 5328
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -105,7 +105,7 @@
   "https://www.cigarking.com/aj-fernandez-diesel-esteli-puro-5-5x54-10-pack-40-off-retail-free-shipping-on-your-entire-order/": {
     "price": 80.34,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/aj-fernandez-habana-leon-serie-f-2000-churchill-7x52-bundle-20/": {
     "price": 119.95,
@@ -215,7 +215,7 @@
   "https://www.cigarking.com/alec-bradley-black-market-churchill-7x50-10-pack/": {
     "price": 83.95,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/alec-bradley-filthy-ghooligan-2025-limited-edition-toro-6x50-pack-of-6/": {
     "price": 43.5,
@@ -1100,22 +1100,22 @@
   "https://www.cigarking.com/copy-of-macanudo-inspirado-green-churchill-7x48-box-25/": {
     "price": 122.49,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-macanudo-inspirado-green-gigante-6x60-box-20/": {
     "price": 124.99,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-macanudo-inspirado-green-robusto-5x52-box-25/": {
     "price": 114.99,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-macanudo-inspirado-green-toro-6x50-box-25/": {
     "price": 119.95,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-macanudo-inspirado-white-churchill-7x48-box-20-anyb/": {
     "price": 103.0,
@@ -1870,7 +1870,7 @@
   "https://www.cigarking.com/diesel-whiskey-row-robusto-5-5x52-box-25/": {
     "price": 99.95,
     "discount": 65.7,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/djsw2-copy-of-sancho-panza-the-original-gigante-6x60-box-20/": {
     "price": 83.95,
@@ -2660,77 +2660,77 @@
   "https://www.cigarking.com/macanudo-gold-crystal-no-tubes-5-5x50-5-pack/": {
     "price": 44.97,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-black-churchill-7x48-5-pack/": {
     "price": 25.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-black-churchill-7x48-box-20/": {
     "price": 100.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-black-robusto-4-8x48-5-pack/": {
     "price": 22.5,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-black-robusto-4-8x48-box-20/": {
     "price": 90.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-black-robusto-tubo-4-8x48-5-pack/": {
     "price": 26.25,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-black-robusto-tubo-4-8x48-box-20/": {
     "price": 105.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-black-toro-5-5x54-5-pack/": {
     "price": 25.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-black-toro-5-5x54-box-20/": {
     "price": 100.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-green-churchill-7x48-5-pack/": {
     "price": 24.5,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-green-gigante-6x60-5-pack/": {
     "price": 31.25,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-green-robusto-5x52-5-pack/": {
     "price": 23.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-green-toro-6x50-5-pack/": {
     "price": 24.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-orange-churchill-7x50-box-20/": {
     "price": 122.49,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-orange-gigante-6x60-box-20/": {
     "price": 124.99,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-orange-robusto-5x50-box-20/": {
     "price": 114.99,
@@ -2740,7 +2740,7 @@
   "https://www.cigarking.com/macanudo-inspirado-orange-robusto-tubo-5x50-box-20/": {
     "price": 119.95,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-orange-toro-6x50-box-20/": {
     "price": 75.0,
@@ -2760,22 +2760,22 @@
   "https://www.cigarking.com/macanudo-inspirado-red-minis-3x20-5-tins-of-20/": {
     "price": 41.22,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-red-minis-3x20-tin-of-20/": {
     "price": 8.25,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-red-robusto-5x50-5-pack/": {
     "price": 28.75,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-red-robusto-5x50-box-20/": {
     "price": 114.99,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-red-toro-6x50-box-20/": {
     "price": 119.95,
@@ -2785,52 +2785,52 @@
   "https://www.cigarking.com/macanudo-inspirado-white-churchill-7x48-5-pack/": {
     "price": 26.95,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-white-churchill-7x48-box-20/": {
     "price": 103.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-white-cigarillos-4-2x32-1-tin-of-10/": {
     "price": 9.99,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-white-cigarillos-ascot-4-2x32-10-tins-of-10/": {
     "price": 99.95,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-white-gigante-6x60-box-20/": {
     "price": 105.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-white-gigante-gordo-6x60-5-pack/": {
     "price": 26.25,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-white-minis-3x20-5-tins-of-20/": {
     "price": 41.22,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-white-minis-3x20-tin-of-20/": {
     "price": 8.25,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-white-robusto-5x50-5-pack/": {
     "price": 23.25,
     "discount": 49.9,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-white-robusto-5x50-box-20/": {
     "price": 93.0,
     "discount": 49.9,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-inspirado-white-toro-6-5x50-5-pack/": {
     "price": 24.5,
