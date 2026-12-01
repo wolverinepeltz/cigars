@@ -1,6 +1,11 @@
 {
   "_meta": {
-    "last_examined": 6643
+    "last_examined": 6647
+  },
+  "https://foxcigar.com/shop/black-friday/get-jolly-with-liga/": {
+    "price": 127.75,
+    "discount": 65.0,
+    "active": true
   },
   "https://foxcigar.com/shop/bundles/j-c-newman-bundles/havana-q-double-churchill/": {
     "price": 53.83,
@@ -55,12 +60,12 @@
   "https://foxcigar.com/shop/cigars/angelenos-gran-toro-54/?attribute_pa_cigar-count=5-pack": {
     "price": 45.5,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/angelenos-gran-toro-54/?attribute_pa_cigar-count=single": {
     "price": 9.1,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/angelenos-robusto-2/?attribute_pa_cigar-count=5-pack": {
     "price": 35.0,
@@ -110,7 +115,7 @@
   "https://foxcigar.com/shop/cigars/deadwood-tobacco-co-the-girl-with-no-name-corona/?attribute_pa_cigar-count=10ct-box": {
     "price": 59.99,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/god-of-fire-never-back-down-and-special-reserve-black-sampler/": {
     "price": 134.5,
@@ -332,6 +337,11 @@
     "discount": 50.0,
     "active": true
   },
+  "https://foxcigar.com/shop/cigars/oliva-serie-g-cameroon-cigarillo-2/?attribute_pa_cigar-count=10ct-sleeve": {
+    "price": 113.6,
+    "discount": 50.0,
+    "active": true
+  },
   "https://foxcigar.com/shop/cigars/oliva-serie-g-churchill-2/?attribute_pa_cigar-count=25ct-box": {
     "price": 111.35,
     "discount": 50.0,
@@ -394,6 +404,11 @@
   },
   "https://foxcigar.com/shop/cigars/oliva-serie-o-double-toro-2/?attribute_pa_cigar-count=10ct-box": {
     "price": 64.12,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://foxcigar.com/shop/cigars/oliva-serie-o-habano-cigarillo-2/?attribute_pa_cigar-count=10ct-sleeve": {
+    "price": 119.23,
     "discount": 50.0,
     "active": true
   },
@@ -481,6 +496,11 @@
     "price": 110.07,
     "discount": 50.0,
     "active": false
+  },
+  "https://foxcigar.com/shop/cigars/oliva-serie-v-melanio-maduro-robusto/?attribute_pa_cigar-count=10ct-box": {
+    "price": 75.68,
+    "discount": 50.0,
+    "active": true
   },
   "https://foxcigar.com/shop/cigars/oliva-serie-v-melanio-maduro-torpedo/?attribute_pa_cigar-count=10ct-box": {
     "price": 102.04,
@@ -665,7 +685,7 @@
   "https://foxcigar.com/shop/cigars/taste-of-oliva-sampler/": {
     "price": 48.36,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/the-patriot-kit-blue/": {
     "price": 59.99,
@@ -686,5 +706,10 @@
     "price": 134.5,
     "discount": 50.0,
     "active": false
+  },
+  "https://foxcigar.com/shop/samplers/oliva-special-release-sampler/": {
+    "price": 38.24,
+    "discount": 50.0,
+    "active": true
   }
 }
