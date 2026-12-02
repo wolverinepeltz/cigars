@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 5328
+    "last_examined": 5368
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -1680,12 +1680,12 @@
   "https://www.cigarking.com/copy-of-the-oscar-maduro-corona-5-2x44-box-11/": {
     "price": 91.87,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-the-oscar-maduro-robusto-5x50-box-11/": {
     "price": 99.53,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-the-oscar-maduro-sixty-gordo-6x60-box-11/": {
     "price": 118.32,
