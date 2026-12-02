@@ -115,12 +115,12 @@
   "https://www.cigarsdirect.com/products/victor-sinclair-serie-55-imperial-habano-robusto?variant=37996758368433": {
     "price": 89.99,
     "discount": 55.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarsdirect.com/products/victor-sinclair-serie-55-imperial-habano-torpedo?variant=37996758466737": {
     "price": 99.99,
     "discount": 55.6,
-    "active": true
+    "active": false
   },
   "https://www.cigarsdirect.com/products/victor-sinclair-serie-55-imperial-maduro-robusto?variant=37997203718321": {
     "price": 89.95,
