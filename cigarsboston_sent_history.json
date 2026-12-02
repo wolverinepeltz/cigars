@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 3388
+    "last_examined": 3389
   },
   "https://cigarsboston.com/products/aj-fernandez-empress-of-cuba-maduro-churchill?variant=43981344473335": {
     "price": 97.99,
@@ -250,7 +250,7 @@
   "https://cigarsboston.com/products/dark-shark-robusto-connecticut?variant=49063485341943": {
     "price": 47.99,
     "discount": 52.0,
-    "active": true
+    "active": false
   },
   "https://cigarsboston.com/products/dark-shark-toro-broadleaf-maduro?variant=42793471246583": {
     "price": 52.99,
