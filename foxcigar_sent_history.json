@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 6647
+    "last_examined": 6652
   },
   "https://foxcigar.com/shop/black-friday/get-jolly-with-liga/": {
     "price": 127.75,
@@ -100,7 +100,7 @@
   "https://foxcigar.com/shop/cigars/ashton-vsg-and-5-cigar-samplers-package-deal/": {
     "price": 99.99,
     "discount": 39.5,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/autographed-perez-carrillo-encore-noir/?attribute_pa_cigar-count=10ct-box": {
     "price": 99.99,
@@ -140,12 +140,12 @@
   "https://foxcigar.com/shop/cigars/la-aurora-barrel-aged-by-karl-malone-robusto-2/?attribute_pa_cigar-count=25ct-box": {
     "price": 146.87,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/la-aurora-barrel-aged-by-karl-malone-sumo-toro-2/?attribute_pa_cigar-count=20ct-box": {
     "price": 140.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/la-aurora-cameroon-1903-gran-toro-2/?attribute_pa_cigar-count=20ct-box": {
     "price": 122.5,
@@ -345,7 +345,7 @@
   "https://foxcigar.com/shop/cigars/oliva-serie-g-churchill-2/?attribute_pa_cigar-count=25ct-box": {
     "price": 111.35,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/oliva-serie-g-double-robusto-2/?attribute_pa_cigar-count=25ct-box": {
     "price": 131.6,
@@ -365,7 +365,7 @@
   "https://foxcigar.com/shop/cigars/oliva-serie-g-maduro-churchill/?attribute_pa_cigar-count=24ct-box": {
     "price": 113.6,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/oliva-serie-g-maduro-robusto-2/?attribute_pa_cigar-count=24ct-box": {
     "price": 105.73,
@@ -395,7 +395,7 @@
   "https://foxcigar.com/shop/cigars/oliva-serie-g-torpedo/?attribute_pa_cigar-count=25ct-box": {
     "price": 111.35,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/oliva-serie-o-churchill-2/?attribute_pa_cigar-count=20ct-box": {
     "price": 109.11,
@@ -505,7 +505,7 @@
   "https://foxcigar.com/shop/cigars/oliva-serie-v-melanio-maduro-torpedo/?attribute_pa_cigar-count=10ct-box": {
     "price": 102.04,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://foxcigar.com/shop/cigars/oliva-serie-v-melanio-torpedo-2/?attribute_pa_cigar-count=10ct-box": {
     "price": 102.04,
