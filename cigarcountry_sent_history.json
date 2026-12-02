@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 3875
+    "last_examined": 3876
   },
   "https://cigarcountry.com/product/best-of-the-best-essential-assortment/?attribute_pa_size=box-of-12": {
     "price": 74.95,
@@ -135,7 +135,7 @@
   "https://cigarcountry.com/product/henry-clay-rothchilde/?attribute_pa_size=box-of-25": {
     "price": 85.95,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://cigarcountry.com/product/henry-clay-toro/?attribute_pa_size=box-of-25": {
     "price": 115.95,
