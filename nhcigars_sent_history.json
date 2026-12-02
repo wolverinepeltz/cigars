@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 3173
+    "last_examined": 3176
   },
   "https://nhcigars.com/product/3-leaf-cigar-sampler/": {
     "price": 112.99,
@@ -1122,6 +1122,11 @@
     "discount": 41.0,
     "active": true
   },
+  "https://nhcigars.com/product/major-general-john-stark-cigars/": {
+    "price": 129.99,
+    "discount": 42.2,
+    "active": true
+  },
   "https://nhcigars.com/product/mi-querida-gran-bufalo-7-0-x-64-box-of-10/": {
     "price": 139.99,
     "discount": 34.9,
@@ -1505,7 +1510,7 @@
   "https://nhcigars.com/product/organic-house-blend-connecticut-toro/": {
     "price": 75.99,
     "discount": 39.7,
-    "active": true
+    "active": false
   },
   "https://nhcigars.com/product/organic-house-blend-connecticut/": {
     "price": 22.99,
@@ -1805,7 +1810,7 @@
   "https://nhcigars.com/product/padron-1964-anniversary-maduro-diplomatico-5-pack/": {
     "price": 104.99,
     "discount": 34.4,
-    "active": true
+    "active": false
   },
   "https://nhcigars.com/product/padron-1964-anniversary-maduro-exclusivo-5-pack/": {
     "price": 95.99,
@@ -2055,7 +2060,7 @@
   "https://nhcigars.com/product/plasencia-alma-del-fuego-sampler/": {
     "price": 45.99,
     "discount": 51.6,
-    "active": false
+    "active": true
   },
   "https://nhcigars.com/product/plasencia-reserva-original-nestico-4-5-x-36-box-of-25/": {
     "price": 132.99,
