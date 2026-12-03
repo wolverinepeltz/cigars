@@ -2,7 +2,7 @@
 
 Daily cigar deal alerts. Every store is an entry in `stores.yml`. One
 script (`deal_alert.py`) reads a store, emails its deals and saves what it
-sent in `<store>_sent_history.json`. One workflow
+sent in `history/<store>_sent_history.json`. One workflow
 (`.github/workflows/deal_alerts.yml`) runs each store once a day.
 
     python deal_alert.py --list                today's run times
@@ -94,8 +94,7 @@ they are and are upgraded on the next save.
 or phrase per line (a brand, a cigar line, a kind of product like
 `sampler`, or a product link). A deal is skipped when its name, brand or
 size contains the entry as whole words; capitals and accents don't
-matter. Each run's log shows what it skipped. (`blacklist.json` is the
-separate domain list for the disabled Smoking Hub script.)
+matter. Each run's log shows what it skipped.
 
 ## Shared components (`dealalerts/`)
 
@@ -174,9 +173,11 @@ same email through `emailfmt.py`). Hiland's and Cigar Place are listed in
   CSV reports in `data/` (not emailed), emails on any discount change.
 - `cigarplace_scraper.py` (Cigar Place): drives a real browser (Playwright)
   and can check star ratings.
-- `scraper.py` (Smoking Hub): reads a deals blog with coupon codes, not a
-  store's prices. **Disabled**: it isn't in `stores.yml`, its workflow has
-  no schedule (manual runs only) and it keeps its own email.
+- `archive/smokinghub/scraper.py` (Smoking Hub): reads a deals blog with
+  coupon codes, not a store's prices. **Archived**: it isn't in
+  `stores.yml` and has no workflow. Its state files and its own domain
+  blacklist sit beside it. `archive/probe.py` is a one-off Cigar Place
+  page probe.
 
 ## When a site blocks GitHub
 

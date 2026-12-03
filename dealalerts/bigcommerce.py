@@ -239,7 +239,7 @@ class BigCommerceStore:
     """
     name                   shown in logs and email
     base_url               e.g. "https://www.cigarking.com"
-    history_file           Path to <store>_sent_history.json
+    history_file           Path to history/<store>_sent_history.json
     core_categories        category paths always scanned, e.g. ["weekly-deals"]
     full_catalog_category  path scanned by --full-catalog; None means every
                            category in the sitemap

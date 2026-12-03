@@ -17,7 +17,7 @@ Store settings
     args                    extra command-line options for every run
     env                     environment variables for the run; {tool_cache}
                             becomes the runner's tool folder
-    history_file            defaults to <key>_sent_history.json
+    history_file            defaults to history/<key>_sent_history.json
 Everything else in a store's entry goes to its platform (collections,
 core_categories, deal_categories, ...); see the class in dealalerts/.
 
@@ -62,7 +62,7 @@ def load(path=CONFIG_FILE):
         store.setdefault("enabled", True)
         store.setdefault("runner", "cloud")
         store.setdefault("timeout", 30)
-        store.setdefault("history_file", f"{key}_sent_history.json")
+        store.setdefault("history_file", f"history/{key}_sent_history.json")
         if store["runner"] not in ("cloud", "home"):
             raise SystemExit(f"{key}: runner must be cloud or home")
     return cfg

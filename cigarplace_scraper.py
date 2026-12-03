@@ -16,7 +16,7 @@ discount + price filters are looked up, so it's 1-2 API calls per run.
 
 Only NEW deals are sent: URLs never emailed before, plus previously
 emailed URLs whose price has since dropped by at least PRICE_DROP_MIN.
-Each sent URL is saved in cigarplace_sent_history.json with the price
+Each sent URL is saved in history/cigarplace_sent_history.json with the price
 it was emailed at, raised whenever the site's price goes up.
 
 Credentials: reads the Gmail App Password from the GMAIL_PASSWORD
@@ -67,7 +67,7 @@ try:
 except NameError:
     BASE_DIR = os.getcwd()
 
-HISTORY_FILE = os.path.join(BASE_DIR, "cigarplace_sent_history.json")
+HISTORY_FILE = os.path.join(BASE_DIR, "history", "cigarplace_sent_history.json")
 OUTPUT_CSV   = os.path.join(BASE_DIR, "cigarplace_deals.csv")
 
 # ── Constants ─────────────────────────────────────────────────────────────────

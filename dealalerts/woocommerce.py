@@ -170,7 +170,7 @@ class WooCommerceStore:
     """
     name          shown in logs and email
     base_url      e.g. "https://nhcigars.com"
-    history_file  Path to <store>_sent_history.json
+    history_file  Path to history/<store>_sent_history.json
     defaults      default CLI values, e.g. {"min_discount": 30}
     ref_label     what to call regular_price in the email: "was" (the
                   store's own regular price) or "MSRP"

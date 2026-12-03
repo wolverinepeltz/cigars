@@ -3,7 +3,7 @@ Shared pieces every deal alert needs, whatever platform the store runs on:
 
     fetch()        HTTP GET with retries and polite backoff
     Rules          the discount / price filter (with an optional second rule)
-    History        the <store>_sent_history.json file: what's been emailed,
+    History        the history/<store>_sent_history.json file: what's been emailed,
                    and which deals are currently live
     send_email()   the Gmail alert (built in emailfmt.py)
     run()          the command line every store shares (through deal_alert.py)
@@ -286,7 +286,7 @@ META_KEY = "_meta"    # run bookkeeping stored alongside the deals
 
 class History:
     """
-    The <store>_sent_history.json file. One entry per deal URL:
+    The history/<store>_sent_history.json file. One entry per deal URL:
 
         {"price": 89.95, "discount": 40.0, "active": true}
 

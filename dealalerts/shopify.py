@@ -87,7 +87,7 @@ class ShopifyStore:
     """
     name          shown in logs and email
     base_url      e.g. "https://gtcigars.com"
-    history_file  Path to <store>_sent_history.json
+    history_file  Path to history/<store>_sent_history.json
     collections   collection handles scanned by default
     defaults      default CLI values, e.g. {"min_discount": 35}
     vendor_is_brand  False when the store puts its own name in "vendor"
