@@ -1,3 +1,7 @@
 __pycache__/
 .tool-cache/
 debug/
+hilands/cigars.csv
+hilands/cigars-changes.csv
+hilands/run.log
+cigarplace/cigarplace_deals.csv

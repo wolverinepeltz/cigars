@@ -79,13 +79,13 @@ jobs:
           cat "$GITHUB_OUTPUT"
 
       - name: Record what was started
-        # run_log.json is how the next wake-up knows these already ran today.
+        # history/run_log.json is how the next wake-up knows these already ran today.
         env:
           CLAIMED: ${{ steps.due.outputs.claimed }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add run_log.json 2>/dev/null || exit 0
+          git add history/run_log.json 2>/dev/null || exit 0
           git diff --staged --quiet && exit 0
           git commit -m "Start $CLAIMED [skip ci]"
           pushed=no
@@ -156,7 +156,7 @@ jobs:
           git checkout -- . 2>/dev/null || true
           git pull --rebase origin main || exit 0
           python deal_alert.py --failed "$KEY"
-          git add run_log.json
+          git add history/run_log.json
           git diff --staged --quiet && exit 0
           git commit -m "Failed: $NAME [skip ci]"
           git push || echo "Couldn't record the failure; no retry today."

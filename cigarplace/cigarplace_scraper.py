@@ -53,12 +53,14 @@ STAMPED_BATCH     = 50    # product IDs per API call
 # ══════════════════════════════════════════════════════════════════════════════
 
 # ── Imports ───────────────────────────────────────────────────────────────────
-import asyncio, csv, json, math, re, time
+import asyncio, csv, json, math, re, sys, time
 import urllib.request
 
 from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright
 
+# The shared code (dealalerts/) is one folder up, at the top of the repo.
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from dealalerts import blacklist, emailfmt
 
 # ── State files ───────────────────────────────────────────────────────────────
@@ -67,7 +69,9 @@ try:
 except NameError:
     BASE_DIR = os.getcwd()
 
-HISTORY_FILE = os.path.join(BASE_DIR, "history", "cigarplace_sent_history.json")
+# Sent history sits with every other store's, in history/ at the top of the repo.
+HISTORY_FILE = os.path.join(os.path.dirname(BASE_DIR), "history",
+                            "cigarplace_sent_history.json")
 OUTPUT_CSV   = os.path.join(BASE_DIR, "cigarplace_deals.csv")
 
 # ── Constants ─────────────────────────────────────────────────────────────────

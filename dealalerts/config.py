@@ -40,7 +40,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_FILE = ROOT / "stores.yml"
-RUN_LOG = ROOT / "run_log.json"
+RUN_LOG = ROOT / "history" / "run_log.json"
 
 # Settings the runner uses itself; the rest are passed to the platform class.
 RULE_KEYS = ("min_discount", "max_price", "alt_min_discount", "alt_min_price",

@@ -8,6 +8,21 @@ sent in `history/<store>_sent_history.json`. One workflow
     python deal_alert.py --list                today's run times
     python deal_alert.py nhcigars --dry-run    try a store without emailing
 
+## Layout
+
+| Where | What |
+|---|---|
+| `deal_alert.py` | The one script every store runs through |
+| `stores.yml` | Every store's settings and the daily schedule window |
+| `deal_blacklist.txt` | Deals never to email, from any store |
+| `dealalerts/` | Shared code: config, fetching, rules, email, the three platform readers |
+| `dealalerts/sites/` | Page reading for stores on a platform with no shared reader |
+| `history/` | What each store last emailed, plus `run_log.json` (which stores ran today) |
+| `hilands/` | Hiland's own crawler, its `config.yml`, package list and `data/` snapshots |
+| `cigarplace/` | Cigar Place's own scraper |
+| `archive/` | Retired code (Smoking Hub, an old probe) |
+| `.github/workflows/` | `deal_alerts.yml` runs everything and starts the Hiland's and Cigar Place workflows |
+
 ## stores.yml
 
 Each store's entry holds everything specific to it: name, platform, site
@@ -37,7 +52,8 @@ pin its time with `run_at: "HH:MM"`; `--list` flags one that lands within
 
 GitHub only reads run times from a workflow file, so `deal_alerts.yml`
 wakes every 15 minutes and asks `deal_alert.py --due` which stores'
-times have passed without a run today. It records them in `run_log.json`
+times have passed without a run today. It records them in
+`history/run_log.json`
 and runs them. Most wake-ups find nothing and end in seconds. A store
 therefore starts up to 15 minutes after its time (more when GitHub is slow).
 
@@ -169,10 +185,12 @@ Still on their own scripts, because they work differently (they send the
 same email through `emailfmt.py`). Hiland's and Cigar Place are listed in
 `stores.yml` for their run time only:
 
-- `hilands_crawl.py` (Hiland's): settings in `config.yml`, pack-size filter,
-  CSV reports in `data/` (not emailed), emails on any discount change.
-- `cigarplace_scraper.py` (Cigar Place): drives a real browser (Playwright)
-  and can check star ratings.
+- `hilands/` (Hiland's): `hilands_crawl.py`, its settings in
+  `hilands/config.yml`, its package list, and CSV reports in
+  `hilands/data/` (not emailed). Pack-size filter; emails on any discount
+  change.
+- `cigarplace/` (Cigar Place): `cigarplace_scraper.py` drives a real
+  browser (Playwright) and can check star ratings.
 - `archive/smokinghub/scraper.py` (Smoking Hub): reads a deals blog with
   coupon codes, not a store's prices. **Archived**: it isn't in
   `stores.yml` and has no workflow. Its state files and its own domain

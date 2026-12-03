@@ -6,7 +6,9 @@ name: hilands cigar deals
 # fingerprint, so the script falls back to a real Chrome (Playwright).
 # Runner setup: README.md, "Home runner".
 #
-# All crawl settings live in config.yml, not here.
+# Everything Hiland's is in the hilands/ folder: the script, its settings
+# (hilands/config.yml), its package list and its data/ snapshots. The steps
+# below run inside that folder.
 # GMAIL_PASSWORD must be set under
 #   Settings > Secrets and variables > Actions > New repository secret
 # using a Gmail App Password, not your account password.
@@ -30,6 +32,7 @@ jobs:
     defaults:
       run:
         shell: powershell
+        working-directory: hilands
     env:
       PYTHONUTF8: "1"
       PYTHONIOENCODING: utf-8
@@ -117,9 +120,9 @@ jobs:
         with:
           name: hilands-${{ github.run_number }}
           path: |
-            cigars.csv
-            cigars-changes.csv
-            run.log
+            hilands/cigars.csv
+            hilands/cigars-changes.csv
+            hilands/run.log
           if-no-files-found: warn
           retention-days: 90
 

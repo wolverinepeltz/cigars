@@ -8,8 +8,8 @@ least MIN_PACK, at or under MAX_PRICE, and in stock.
 
 Settings live in config.yml next to this file. Run with no arguments:
 
-    pip install -r requirements.txt
-    python hilands_crawl.py
+    pip install -r hilands/requirements.txt
+    python hilands/hilands_crawl.py
 
 Only CHANGED deals are emailed: items never seen before, and items whose
 discount moved since the last run. Comparison is against data/latest.csv,
@@ -40,6 +40,8 @@ import requests
 import yaml
 from bs4 import BeautifulSoup
 
+# The shared code (dealalerts/) is one folder up, at the top of the repo.
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from dealalerts import blacklist, emailfmt
 
 BASE = "https://www.hilandscigars.com"
@@ -48,6 +50,7 @@ ROOT = f"{BASE}/shop/cigars/"
 # ── Files this script owns ────────────────────────────────────────────────────
 # Paths resolve against the script's own directory, so it behaves the same
 # whether launched from the repo root, from cron, or from anywhere else.
+# Everything Hiland's lives in this folder (hilands/).
 try:
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 except NameError:

@@ -30,12 +30,12 @@ stores:
 
   cigarplace:
     name: Cigar Place
-    platform: workflow          # own script (cigarplace_scraper.py) and workflow
+    platform: workflow          # own script (cigarplace/) and workflow
     workflow: cigarplace
 
   hilands:
     name: Hiland's
-    platform: workflow          # own script (hilands_crawl.py), settings in config.yml
+    platform: workflow          # own script and settings (hilands/)
     workflow: hilands
     runner: home
 

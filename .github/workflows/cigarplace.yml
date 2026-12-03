@@ -24,7 +24,7 @@ jobs:
         env:
           GMAIL_PASSWORD: ${{ secrets.GMAIL_PASSWORD }}
           PYTHONUNBUFFERED: "1"
-        run: python cigarplace_scraper.py
+        run: python cigarplace/cigarplace_scraper.py
       - name: Commit updated state files
         run: |
           git config user.name "github-actions"
