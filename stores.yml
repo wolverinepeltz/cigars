@@ -112,9 +112,11 @@ stores:
 
   federalcigar:
     name: Federal Cigar
+    enabled: false                  # off: the site turns automated requests away
+                                    # (HTTP 202 bot check from GitHub's servers,
+                                    # dropped connections from the home PC)
     platform: woocommerce
     base_url: https://federalcigar.com
-    runner: home                    # answers GitHub's servers with a bot check (HTTP 202)
     # No "was" or MSRP price: anything under the Deals category (or a brand
     # subcategory beneath it) at or under max_price is a deal.
     deal_categories: [deals]

@@ -30,7 +30,7 @@ its own. The settings are listed at the top of `dealalerts/config.py`.
 
 `schedule` in `stores.yml` gives a window (7 AM to 7 PM Denver time).
 Enabled stores are spaced evenly across it in the order they are listed, so
-the order in the file is the schedule: with 24 stores, one every 30
+the order in the file is the schedule: with 23 stores, one about every 31
 minutes. Add, remove or reorder stores and the times adjust. A store can
 pin its time with `run_at: "HH:MM"`; `--list` flags one that lands within
 15 minutes of another. Times are Denver time and don't shift in summer.
@@ -151,8 +151,9 @@ its Deals category (or a brand subcategory beneath it) at or under
 `--max-price` is emailed, marked `on the deals page`, along with price
 drops. That is the `deal_categories` setting in `dealalerts/woocommerce.py`.
 
-Federal Cigar answers GitHub's servers with a bot check (HTTP 202), so it
-runs on the home PC.
+Federal Cigar is set up but **off** (`enabled: false`): its site turns
+automated requests away, with a bot check (HTTP 202) from GitHub's servers
+and dropped connections from the home PC.
 
 Cigar Outlet prices its whole store at about half of MSRP, so nearly
 everything in stock at or under `--max-price` qualifies. Most of Oxford
@@ -201,7 +202,7 @@ use the same two settings in its own `env`.
 ## Home runner
 
 Stores with `runner: home` in `stores.yml` (Perfect Cigar Blend, Smoke Inn,
-Federal Cigar, Hiland's, and Cigora when enabled) run on a Windows PC at
+Hiland's, and Cigora when enabled) run on a Windows PC at
 home, through a GitHub self-hosted runner labelled `home-cigars`. The
 "home" job in `deal_alerts.yml` and Hiland's workflow say
 `runs-on: [self-hosted, Windows, home-cigars]`; nothing else runs there.
