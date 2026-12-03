@@ -16,6 +16,7 @@ on:
     # 7:28 AM Denver in winter (MST), 8:28 AM in summer (MDT). Cron is UTC.
     - cron: "28 14 * * *"
   workflow_dispatch:
+  workflow_call:   # started by deal_alerts.yml at the time set in stores.yml
 
 concurrency:
   group: hilands-deals

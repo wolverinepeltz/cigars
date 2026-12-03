@@ -1,0 +1,237 @@
+# Every store the deal alerts read, how each is read, and when each runs.
+# One script (deal_alert.py) and one workflow (.github/workflows/deal_alerts.yml)
+# work from this file.
+#
+#   python deal_alert.py --list              today's times
+#   python deal_alert.py nhcigars --dry-run  try one store without emailing
+#
+# To add a store: add an entry under "stores". Its place in the list decides
+# its time of day. Settings are explained in dealalerts/config.py and README.md.
+
+schedule:
+  timezone: America/Denver
+  # Stores are spaced evenly between these times, in the order listed below.
+  # Add or remove a store and every time shifts to keep the gaps equal.
+  # A store can pin its own time with  run_at: "HH:MM".
+  start: "07:00"
+  end: "19:00"
+  # The workflow wakes every 15 minutes and starts what's due. If some were
+  # missed (GitHub skipped wake-ups), at most this many start per wake-up.
+  max_per_wakeup: 2
+
+# Applied to every store unless it sets its own.
+defaults:
+  min_discount: 30      # % off
+  max_price: 150        # dollars
+  runner: cloud         # cloud = GitHub's servers, home = the home PC
+  timeout: 30           # minutes
+
+stores:
+
+  cigarplace:
+    name: Cigar Place
+    platform: workflow          # own script (cigarplace_scraper.py) and workflow
+    workflow: cigarplace
+
+  hilands:
+    name: Hiland's
+    platform: workflow          # own script (hilands_crawl.py), settings in config.yml
+    workflow: hilands
+    runner: home
+
+  gtcigars:
+    name: GT Cigars
+    platform: shopify
+    base_url: https://gtcigars.com
+    timeout: 15
+    # shop-all-cigars is the full catalog; the deal collections are added in
+    # case a promo item isn't filed under it. Duplicates are removed.
+    collections: [shop-all-cigars, daily-deals, weekly-deals, monthly-deals]
+
+  cigaroutlet:
+    name: Cigar Outlet
+    platform: woocommerce
+    base_url: https://cigaroutlet.com
+    # The whole store is about half of MSRP, so nearly everything in stock
+    # at or under max_price qualifies.
+    ref_label: MSRP
+    # Pack count and dimensions are product attributes, not in the name.
+    size_attributes: [Cigar Count, Quantity, Size]
+
+  cigarking:
+    name: Cigar King
+    platform: bigcommerce
+    base_url: https://www.cigarking.com
+    timeout: 90
+    # Always scanned, on top of deal pages found in the sitemap. The hidden
+    # weekend offers page is email-only and missing from the sitemap.
+    core_categories:
+      - weekly-deals
+      - slam-packs
+      - weekend-preview-sale-hidden-offers
+    full_catalog_category: null   # --full-catalog = every sitemap category
+
+  cigarsdaily:
+    name: Cigars Daily
+    platform: woocommerce
+    base_url: https://cigarsdaily.com
+
+  cigarsncigars:
+    name: Cigars N Cigars
+    platform: bigcommerce
+    base_url: https://cigarsncigars.com
+    timeout: 90
+    core_categories:
+      - cigar-deals                 # "Specials"
+      - clearance-premium-cigars    # "Clearance"
+      - deals
+    full_catalog_category: cigars   # --full-catalog adds the all-cigars listing
+    args: [--full-catalog]          # every run scans the whole site
+
+  oxfordcigar:
+    name: Oxford Cigar Company
+    platform: woocommerce
+    base_url: https://oxfordcigarcompany.com
+    # Sale prices are mostly about 10% off, so this is quiet at 30%.
+    skip_categories: [swag, coffee, mugs, hats, shirts, membership, memberships,
+                      humidification, gift, torches, cases, boveda]
+
+  coronacigar:
+    name: Corona Cigar
+    platform: bigcommerce
+    base_url: https://www.coronacigar.com
+    timeout: 90
+    # Discounts are against MSRP; on multi-size listings both are ranges and
+    # the discount is measured on the top of each (the box).
+    core_categories:
+      - cigar-deals
+      - cigars/categories/clearance-cigars
+      - cigars/cigar-fan-favorites/cigar-deals
+    full_catalog_category: null
+
+  federalcigar:
+    name: Federal Cigar
+    platform: woocommerce
+    base_url: https://federalcigar.com
+    # No "was" or MSRP price: anything under the Deals category (or a brand
+    # subcategory beneath it) at or under max_price is a deal.
+    deal_categories: [deals]
+    deal_label: on the deals page
+    strip_labels: true              # "Shape/Size: Toro, Pack: 5 Pack" -> "Toro, 5 Pack"
+    skip_categories: [events, beer, wine, membership]
+
+  cigarcircus:
+    name: Cigar Circus
+    platform: custom                # Odoo; page reading in the module
+    module: cigarcircus_deal_alert
+    timeout: 20
+
+  thorscigarvault:
+    name: Thor's Cigar Vault
+    platform: woocommerce
+    base_url: https://thorscigarvault.com
+
+  cigarsboston:
+    name: Cigars Boston
+    platform: shopify
+    base_url: https://cigarsboston.com
+    timeout: 15
+    # premium-cigar-blends is the full cigar catalog (about 3,400); special
+    # deals and samplers are added in case one isn't filed under it.
+    collections: [premium-cigar-blends, premium-cigar-special-deals, cigar-sample-packs]
+    vendor_is_brand: false          # vendor is the store's own name; brand comes from tags
+
+  smokeinn:
+    name: Smoke Inn
+    platform: custom                # Miva; page reading in the module
+    module: smokeinn_deal_alert
+    runner: home                    # smokeinn.com doesn't answer GitHub's servers
+    timeout: 60
+    delay: 1.0
+    args: [--full-catalog]          # Clearance plus every line page (~1000 requests)
+
+  tccigar:
+    name: TC Cigar                  # Treasure Coast Cigars
+    platform: shopify
+    base_url: https://www.tccigar.com
+    timeout: 15
+    # "all" is the whole catalog (about 1,065 products); value bundles are
+    # added in case one isn't filed under it.
+    collections: [all, buy-cigar-bundles-value-brand-cigars]
+    ref_label: was                  # marked down from its own regular price
+
+  cigarfederation:
+    name: Cigar Federation
+    platform: shopify
+    base_url: https://store.cigarfederation.com
+    timeout: 15
+    collections: [all]              # Shopify's built-in collection of every product
+    skip_types: [pipe tobacco, lighter, cutter, humidification, ashtray,
+                 cigar case, hat, apparel, accessories, humidor]
+
+  cigarsdirect:
+    name: Cigars Direct
+    platform: shopify
+    base_url: https://www.cigarsdirect.com
+    collections: [all]              # about 7,000 products, 30 pages
+    skip_types: [lighters, swag, hats, ashtrays, accessories, cutters, t-shirts,
+                 desktop humidor, humidors, travel humidor, cigar cases,
+                 humidification, apparel]
+
+  foxcigar:
+    name: Fox Cigar
+    platform: woocommerce
+    base_url: https://foxcigar.com
+
+  iheartcigars:
+    name: iHeartCigars
+    platform: shopify
+    base_url: https://iheartcigars.com
+    timeout: 15
+    collections: [all]
+    skip_types: [cigar accessory]
+
+  mrbundles:
+    name: Mr. Bundles
+    platform: shopify
+    base_url: https://mrbundles.com
+    timeout: 15
+    collections: [all]
+    vendor_is_brand: false
+    ref_label: was
+
+  pcb:
+    name: Perfect Cigar Blend
+    platform: custom                # WooCommerce pages read in the module
+    module: pcb_deal_alert
+    runner: home                    # Cloudflare challenges GitHub's servers
+    timeout: 60
+    env:
+      # Drive Chrome with Patchright and keep its profile (and Cloudflare's
+      # clearance cookie) between runs. See dealalerts/browser.py.
+      DEALALERTS_STEALTH: "1"
+      DEALALERTS_PROFILE: "{tool_cache}/pcb-chrome-profile"
+
+  cigarcountry:
+    name: Cigar Country
+    platform: woocommerce
+    base_url: https://cigarcountry.com   # ships from the Dominican Republic; about 90 pages
+
+  nhcigars:
+    name: NH Cigars
+    platform: woocommerce
+    base_url: https://nhcigars.com
+
+  oakscigar:
+    name: Oaks Cigar
+    platform: woocommerce
+    base_url: https://www.oakscigar.com
+    timeout: 20
+
+  cigora:
+    name: Cigora
+    enabled: false                  # off; set true to schedule it again
+    platform: custom                # Salesforce Commerce; page reading in the module
+    module: cigora_deal_alert
+    runner: home
+    timeout: 60
