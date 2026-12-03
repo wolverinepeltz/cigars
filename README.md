@@ -62,7 +62,7 @@ separate domain list for the disabled Smoking Hub script.)
 | `browser.py` | Last-resort fetching through real Chrome, for sites behind Cloudflare's "Just a moment..." check |
 | `bigcommerce.py` | Reads product tiles from BigCommerce stores and finds their deal pages |
 | `shopify.py` | Reads the product feed from Shopify stores |
-| `woocommerce.py` | Reads the Store API feed from WooCommerce stores |
+| `woocommerce.py` | Reads the Store API feed from WooCommerce stores; can treat a store's deal categories as deals |
 
 | Store | Script | Platform | Page reading |
 |---|---|---|---|
@@ -82,6 +82,9 @@ separate domain list for the disabled Smoking Hub script.)
 | Cigars Daily | `cigarsdaily_deal_alert.py` | WooCommerce | shared |
 | Thor's Cigar Vault | `thorscigarvault_deal_alert.py` | WooCommerce | shared |
 | Fox Cigar | `foxcigar_deal_alert.py` | WooCommerce | shared |
+| Cigar Outlet | `cigaroutlet_deal_alert.py` | WooCommerce | shared (MSRP; size and pack from product attributes) |
+| Oxford Cigar Company | `oxfordcigar_deal_alert.py` | WooCommerce | shared |
+| Federal Cigar | `federalcigar_deal_alert.py` | WooCommerce | shared (Deals category, no "was" price) |
 | Smoke Inn | `smokeinn_deal_alert.py` | Miva | in the script |
 | Perfect Cigar Blend | `pcb_deal_alert.py` | WooCommerce | in the script |
 | Cigora (disabled) | `cigora_deal_alert.py` | Salesforce Commerce | in the script |
@@ -95,6 +98,16 @@ Cigar Circus shows no "was" or MSRP price, so anything in its clearance
 categories at or under `--max-price` is emailed (marked `on clearance`),
 along with price drops. Items elsewhere in its catalog are only emailed
 if they show a struck-through price that meets the discount rules.
+
+Federal Cigar shows no "was" or MSRP price either, so anything filed under
+its Deals category (or a brand subcategory beneath it) at or under
+`--max-price` is emailed, marked `on the deals page`, along with price
+drops. That is the `deal_categories` setting in `dealalerts/woocommerce.py`.
+
+Cigar Outlet prices its whole store at about half of MSRP, so nearly
+everything in stock at or under `--max-price` qualifies. Oxford Cigar
+Company's sale prices are mostly about 10% off, so its alert is quiet
+until a markdown reaches `--min-discount`.
 
 2 Guys Cigars (2guyscigars.com) has no alert: it shows a single price per
 item, with no MSRP or sale price to measure a discount against.

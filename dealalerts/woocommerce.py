@@ -1,6 +1,7 @@
 """
 WooCommerce stores: Cigar Country, NH Cigars, Oaks Cigar, Cigars Daily,
-Thor's Cigar Vault, Fox Cigar.
+Thor's Cigar Vault, Fox Cigar, Cigar Outlet, Oxford Cigar Company, Federal
+Cigar.
 
 WooCommerce sites publish their catalog through the public Store API (the
 same feed the site's own cart and product blocks use):
@@ -20,6 +21,11 @@ with its own price and stock, read from the variation listing, and its
 link opens the product page with that size picked. The variable products
 themselves are read only for their categories, so accessories can be left
 out.
+
+A store that shows no "was" price can name its deal categories instead
+(deal_categories): everything filed under them, or under their
+subcategories, counts as a deal at --max-price or less. The category tree
+comes from /wp-json/wc/store/v1/products/categories.
 """
 
 import html
@@ -61,32 +67,81 @@ def cents(prices, key):
         return None
 
 
-def size_label(variation_text):
-    """The variation's option, without the attribute name in front."""
+def size_label(variation_text, strip_labels=False):
+    """
+    The variation's option, without the attribute name in front. With two
+    or more options ("Shape/Size: Toro, Pack: 5 Pack") the names are kept,
+    unless strip_labels is set and every part has one ("Toro, 5 Pack").
+    """
     text = clean(variation_text)
     if text.count(":") == 1:
         return LABEL_RE.sub("", text)
+    if strip_labels and text.count(":") > 1:
+        parts = [part.strip() for part in text.split(", ")]
+        if all(LABEL_RE.match(part) for part in parts):
+            return ", ".join(LABEL_RE.sub("", part) for part in parts)
     return text
+
+
+def attribute_terms(product, names):
+    """
+    Values of the named attributes ("Size" -> "6 x 52"), in the order asked
+    for. Attributes that pick a variation are left out: on a parent they
+    list every size, and the variation's own label already has the one.
+    """
+    wanted = [n.lower() for n in names]
+    found = {}
+    for attr in product.get("attributes") or []:
+        name = clean(attr.get("name")).lower()
+        if name not in wanted or attr.get("has_variations"):
+            continue
+        terms = [clean(t.get("name")) for t in attr.get("terms") or []]
+        terms = [t for t in terms if t and t.lower() not in ("varies", "n/a")]
+        if len(terms) == 1:
+            found[name] = terms[0]
+    return [found[n] for n in wanted if n in found]
 
 
 def category_slugs(product):
     return [c.get("slug", "") for c in product.get("categories") or []]
 
 
-def is_accessory(slugs):
+def category_ids(product):
+    return {c.get("id") for c in product.get("categories") or []}
+
+
+def is_accessory(slugs, skip_words=SKIP_CATEGORY_WORDS):
     for slug in slugs:
         words = set(slug.lower().split("-"))
-        if slug.lower() in SKIP_CATEGORY_WORDS or words & SKIP_CATEGORY_WORDS:
+        if slug.lower() in skip_words or words & skip_words:
             return True
     return False
 
 
-def brand_of(product):
-    brands = product.get("brands") or []
-    return clean(brands[0].get("name")) if brands else None
+BRAND_SUFFIX_RE = re.compile(r"\s+cigars?(\s+co(mpany)?\.?)?$", re.I)
 
 
-def to_item(product, ref_label, brand=None):
+def brand_of(product, name=None):
+    """
+    The product's brand. Some stores file a product under its maker and its
+    line ("Aging Room" and "Quattro Nicaragua", listed A to Z) or name the
+    brand "AJ Fernandez Cigars"; the one the product name starts with is
+    the maker. Failing that, the first brand listed.
+    """
+    brands = [clean(b.get("name")) for b in product.get("brands") or []]
+    brands = [b for b in brands if b]
+    if not brands:
+        return None
+    title = clean(name or product.get("name")).lower() + " "
+    fits = []
+    for b in brands:
+        for form in (b, BRAND_SUFFIX_RE.sub("", b)):
+            if form and title.startswith(form.lower() + " "):
+                fits.append(form)
+    return max(fits, key=len) if fits else brands[0]
+
+
+def to_item(product, ref_label, brand=None, size=None, listed_deal=None):
     """One item from a simple product or a variation; None if unpriced."""
     prices = product.get("prices") or {}
     price = cents(prices, "price")
@@ -94,10 +149,10 @@ def to_item(product, ref_label, brand=None):
         return None
     regular = cents(prices, "regular_price")
     ref = regular if regular and regular > price else None
-    return {
+    item = {
         "name": clean(product.get("name")),
         "brand": brand_of(product) or brand,
-        "size": size_label(product.get("variation")),
+        "size": size_label(product.get("variation")) if size is None else size,
         "price": price,
         "ref": ref,
         "ref_label": ref_label,
@@ -106,6 +161,9 @@ def to_item(product, ref_label, brand=None):
         "url": product.get("permalink") or "",
         "product_id": product.get("id"),
     }
+    if listed_deal:
+        item["listed_deal"] = listed_deal
+    return item
 
 
 class WooCommerceStore:
@@ -116,14 +174,71 @@ class WooCommerceStore:
     defaults      default CLI values, e.g. {"min_discount": 30}
     ref_label     what to call regular_price in the email: "was" (the
                   store's own regular price) or "MSRP"
+    skip_categories  extra words in category slugs that mean "not a cigar"
+                  at this store, e.g. {"swag", "coffee"}
+    size_attributes  product attributes added to the size label, e.g.
+                  ("Size", "Cigar Count") for a store that keeps the
+                  dimensions and pack count there instead of in the name
+    strip_labels  True to drop the option names from sizes with several
+                  options ("Shape/Size: Toro, Pack: 5 Pack" -> "Toro, 5 Pack")
+    deal_categories  category slugs where everything listed is a deal,
+                  for stores with no "was" price; subcategories count too
+    deal_label    what the email says for those ("on the deals page")
     """
 
-    def __init__(self, name, base_url, history_file, defaults=None, ref_label="was"):
+    def __init__(self, name, base_url, history_file, defaults=None, ref_label="was",
+                 skip_categories=(), size_attributes=(), strip_labels=False,
+                 deal_categories=(), deal_label="on the deals page"):
         self.name = name
         self.base_url = base_url.rstrip("/")
         self.history_file = history_file
         self.defaults = defaults or {}
         self.ref_label = ref_label
+        self.skip_words = SKIP_CATEGORY_WORDS | {w.lower() for w in skip_categories}
+        self.size_attributes = tuple(size_attributes)
+        self.strip_labels = strip_labels
+        self.deal_categories = {c.lower() for c in deal_categories}
+        self.deal_label = deal_label
+
+    def deal_category_ids(self, session, delay):
+        """Ids of the deal categories and everything filed beneath them."""
+        if not self.deal_categories:
+            return set()
+        cats, page = [], 1
+        while True:
+            print(f"Reading categories, page {page}")
+            resp = fetch(f"{self.base_url}{API}/categories", session,
+                         params={"per_page": PAGE_SIZE, "page": page},
+                         accept="application/json")
+            try:
+                batch = resp.json() if resp is not None else None
+            except ValueError:
+                batch = None
+            if not isinstance(batch, list) or not batch:
+                break
+            cats.extend(batch)
+            if len(batch) < PAGE_SIZE:
+                break
+            page += 1
+            time.sleep(delay)
+        ids = {c.get("id") for c in cats
+               if (c.get("slug") or "").lower() in self.deal_categories}
+        if not ids:
+            print(f"  deal categories not found: {', '.join(sorted(self.deal_categories))}")
+        grew = True
+        while grew:  # children, grandchildren, ...
+            more = {c.get("id") for c in cats if c.get("parent") in ids} - ids
+            grew = bool(more)
+            ids |= more
+        return ids
+
+    def size_of(self, product, parent=None):
+        """The variation's label plus any size_attributes not already in it."""
+        label = size_label(product.get("variation"), self.strip_labels)
+        for extra in attribute_terms(parent or product, self.size_attributes):
+            if extra.lower() not in label.lower():
+                label = f"{label}, {extra}" if label else extra
+        return label
 
     def listing(self, session, kind, max_pages, delay):
         """Every product of one type ("simple", "variable", "variation")."""
@@ -151,12 +266,18 @@ class WooCommerceStore:
 
     def scan(self, session, args):
         items, skipped = [], 0
+        deal_ids = self.deal_category_ids(session, args.delay)
+
+        def listed(product):
+            return self.deal_label if category_ids(product) & deal_ids else None
 
         for p in self.listing(session, "simple", args.max_pages, args.delay):
-            if is_accessory(category_slugs(p)) or NON_CIGAR_NAME_RE.search(clean(p.get("name"))):
+            if (is_accessory(category_slugs(p), self.skip_words)
+                    or NON_CIGAR_NAME_RE.search(clean(p.get("name")))):
                 skipped += 1
                 continue
-            item = to_item(p, self.ref_label)
+            item = to_item(p, self.ref_label, size=self.size_of(p),
+                           listed_deal=listed(p))
             if item:
                 items.append(item)
         time.sleep(args.delay)
@@ -170,10 +291,13 @@ class WooCommerceStore:
         for v in self.listing(session, "variation", args.max_pages, args.delay):
             parent = parents.get(v.get("parent"), {})
             name = clean(v.get("name") or parent.get("name"))
-            if is_accessory(category_slugs(parent)) or NON_CIGAR_NAME_RE.search(name):
+            if (is_accessory(category_slugs(parent), self.skip_words)
+                    or NON_CIGAR_NAME_RE.search(name)):
                 skipped += 1
                 continue
-            item = to_item(v, self.ref_label, brand=brand_of(parent))
+            item = to_item(v, self.ref_label, brand=brand_of(parent, name),
+                           size=self.size_of(v, parent),
+                           listed_deal=listed(parent))
             if item:
                 items.append(item)
 
