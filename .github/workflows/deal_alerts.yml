@@ -19,7 +19,11 @@ name: Deal alerts
 # runs on the home PC.
 
 on:
-  # STAGE1: schedule is added once a test run passes
+  schedule:
+    # Every 15 minutes from 6 AM to 9 PM Denver in winter (7 AM to 10 PM in
+    # summer). Cron is UTC; the store times in stores.yml are Denver time and
+    # don't shift with the clocks.
+    - cron: "*/15 13-23,0-3 * * *"
   workflow_dispatch:
     inputs:
       store:

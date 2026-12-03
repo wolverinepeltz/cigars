@@ -1,6 +1,5 @@
-#!/usr/bin/env python3
 """
-pcb_deal_alert.py - email new deals from perfectcigarblend.com.
+pcb.py - reads deals from perfectcigarblend.com.
 
 Perfect Cigar Blend runs on WooCommerce. The page-reading below is specific
 to its catalog pages; fetching, deal rules, sent history, email and the
@@ -9,20 +8,19 @@ command line are shared (dealalerts/core.py).
 Crawls the paginated cigar catalog (/product-category/cigars/page/N/) and
 reads each product's price and "You save X%".
 
-    python pcb_deal_alert.py --dry-run
-    python pcb_deal_alert.py --min-discount 30 --max-price 150
-    python pcb_deal_alert.py --max-pages 5          # quick test
+    python deal_alert.py pcb --dry-run
+    python deal_alert.py pcb
+    python deal_alert.py pcb --max-pages 5          # quick test
 """
 
 import re
 import time
-from pathlib import Path
 from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
 
-from dealalerts.core import fetch, run
+from dealalerts.core import fetch
 
 BASE_URL = "https://perfectcigarblend.com"
 CATALOG_URL_TMPL = f"{BASE_URL}/product-category/cigars/page/{{page}}/"
@@ -113,7 +111,7 @@ def _extract_products(soup: BeautifulSoup) -> list[dict]:
 
 class PerfectCigarBlendStore:
     name = "Perfect Cigar Blend"
-    history_file = Path(__file__).parent / "pcb_sent_history.json"
+    history_file = None   # set from stores.yml
     defaults = {"min_discount": 30, "max_price": 150, "delay": 1.5}
 
     # Safety cap: the catalog has been well under this; a run that reaches
@@ -153,6 +151,3 @@ class PerfectCigarBlendStore:
 
 
 STORE = PerfectCigarBlendStore()
-
-if __name__ == "__main__":
-    run(STORE)

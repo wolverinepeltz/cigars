@@ -1,7 +1,52 @@
 # cigars
 
-Daily cigar deal alerts. Each store is scanned by a GitHub Actions workflow
-that emails deals and saves what it sent in `<store>_sent_history.json`.
+Daily cigar deal alerts. Every store is an entry in `stores.yml`. One
+script (`deal_alert.py`) reads a store, emails its deals and saves what it
+sent in `<store>_sent_history.json`. One workflow
+(`.github/workflows/deal_alerts.yml`) runs each store once a day.
+
+    python deal_alert.py --list                today's run times
+    python deal_alert.py nhcigars --dry-run    try a store without emailing
+
+## stores.yml
+
+Each store's entry holds everything specific to it: name, platform, site
+address, deal rules, what to scan, what to skip, where it runs and how long
+it may take. `defaults` at the top applies to every store that doesn't set
+its own. The settings are listed at the top of `dealalerts/config.py`.
+
+    nhcigars:
+      name: NH Cigars
+      platform: woocommerce
+      base_url: https://nhcigars.com
+
+| `platform` | Meaning |
+|---|---|
+| `shopify`, `bigcommerce`, `woocommerce` | Read entirely from settings by the shared module |
+| `custom` | Page reading lives in `dealalerts/sites/<module>.py`; rules and timing still come from `stores.yml` |
+| `workflow` | Has its own script and workflow file (Hiland's, Cigar Place); only its run time comes from `stores.yml` |
+
+## When each store runs
+
+`schedule` in `stores.yml` gives a window (7 AM to 7 PM Denver time).
+Enabled stores are spaced evenly across it in the order they are listed, so
+the order in the file is the schedule: with 24 stores, one every 30
+minutes. Add, remove or reorder stores and the times adjust. A store can
+pin its time with `run_at: "HH:MM"`; `--list` flags one that lands within
+15 minutes of another. Times are Denver time and don't shift in summer.
+
+GitHub only reads run times from a workflow file, so `deal_alerts.yml`
+wakes every 15 minutes and asks `deal_alert.py --due` which stores'
+times have passed without a run today. It records them in `run_log.json`
+and runs them. Most wake-ups find nothing and end in seconds. A store
+therefore starts up to 15 minutes after its time (more when GitHub is slow).
+
+- If wake-ups are missed, the overdue stores catch up at most two per
+  wake-up (`max_per_wakeup`), plus one on the home PC.
+- A run that fails is tried once more at the next wake-up.
+- `enabled: false` takes a store off the schedule. It can still be run by hand.
+- To run a store by hand: Actions tab > Deal alerts > Run workflow, and type
+  its key (`nhcigars`). Options such as `--dry-run` go in the second box.
 
 ## When a deal is emailed
 
@@ -56,6 +101,7 @@ separate domain list for the disabled Smoking Hub script.)
 
 | File | What it does |
 |---|---|
+| `config.py` | Reads `stores.yml`: builds each store and works out the schedule |
 | `core.py` | Fetching with retries, deal rules, sent history, command-line options |
 | `emailfmt.py` | The email every store sends (layout above) |
 | `blacklist.py` | Reads `deal_blacklist.txt` and skips matching deals |
@@ -64,35 +110,36 @@ separate domain list for the disabled Smoking Hub script.)
 | `shopify.py` | Reads the product feed from Shopify stores |
 | `woocommerce.py` | Reads the Store API feed from WooCommerce stores; can treat a store's deal categories as deals |
 
-| Store | Script | Platform | Page reading |
+| Store | Key in `stores.yml` | Platform | Page reading |
 |---|---|---|---|
-| Cigar King | `cigarking_deal_alert.py` | BigCommerce | shared |
-| Cigars N Cigars | `cigarsncigars_deal_alert.py` | BigCommerce | shared |
-| Corona Cigar | `coronacigar_deal_alert.py` | BigCommerce | shared |
-| GT Cigars | `gtcigars_deal_alert.py` | Shopify | shared |
-| Cigars Boston | `cigarsboston_deal_alert.py` | Shopify | shared (brand from product tags) |
-| TC Cigar | `tccigar_deal_alert.py` | Shopify | shared |
-| Cigar Federation | `cigarfederation_deal_alert.py` | Shopify | shared |
-| Cigars Direct | `cigarsdirect_deal_alert.py` | Shopify | shared |
-| iHeartCigars | `iheartcigars_deal_alert.py` | Shopify | shared |
-| Mr. Bundles | `mrbundles_deal_alert.py` | Shopify | shared (brand from product tags) |
-| Cigar Country | `cigarcountry_deal_alert.py` | WooCommerce | shared |
-| NH Cigars | `nhcigars_deal_alert.py` | WooCommerce | shared |
-| Oaks Cigar | `oakscigar_deal_alert.py` | WooCommerce | shared |
-| Cigars Daily | `cigarsdaily_deal_alert.py` | WooCommerce | shared |
-| Thor's Cigar Vault | `thorscigarvault_deal_alert.py` | WooCommerce | shared |
-| Fox Cigar | `foxcigar_deal_alert.py` | WooCommerce | shared |
-| Cigar Outlet | `cigaroutlet_deal_alert.py` | WooCommerce | shared (MSRP; size and pack from product attributes) |
-| Oxford Cigar Company | `oxfordcigar_deal_alert.py` | WooCommerce | shared |
-| Federal Cigar | `federalcigar_deal_alert.py` | WooCommerce | shared (Deals category, no "was" price) |
-| Smoke Inn | `smokeinn_deal_alert.py` | Miva | in the script |
-| Perfect Cigar Blend | `pcb_deal_alert.py` | WooCommerce | in the script |
-| Cigora (disabled) | `cigora_deal_alert.py` | Salesforce Commerce | in the script |
-| Cigar Circus | `cigarcircus_deal_alert.py` | Odoo | in the script |
+| Cigar King | `cigarking` | BigCommerce | shared |
+| Cigars N Cigars | `cigarsncigars` | BigCommerce | shared |
+| Corona Cigar | `coronacigar` | BigCommerce | shared |
+| GT Cigars | `gtcigars` | Shopify | shared |
+| Cigars Boston | `cigarsboston` | Shopify | shared (brand from product tags) |
+| TC Cigar | `tccigar` | Shopify | shared |
+| Cigar Federation | `cigarfederation` | Shopify | shared |
+| Cigars Direct | `cigarsdirect` | Shopify | shared |
+| iHeartCigars | `iheartcigars` | Shopify | shared |
+| Mr. Bundles | `mrbundles` | Shopify | shared (brand from product tags) |
+| Cigar Country | `cigarcountry` | WooCommerce | shared |
+| NH Cigars | `nhcigars` | WooCommerce | shared |
+| Oaks Cigar | `oakscigar` | WooCommerce | shared |
+| Cigars Daily | `cigarsdaily` | WooCommerce | shared |
+| Thor's Cigar Vault | `thorscigarvault` | WooCommerce | shared |
+| Fox Cigar | `foxcigar` | WooCommerce | shared |
+| Cigar Outlet | `cigaroutlet` | WooCommerce | shared (MSRP; size and pack from product attributes) |
+| Oxford Cigar Company | `oxfordcigar` | WooCommerce | shared |
+| Federal Cigar | `federalcigar` | WooCommerce | shared (Deals category, no "was" price) |
+| Smoke Inn | `smokeinn` | Miva | `dealalerts/sites/smokeinn.py` |
+| Perfect Cigar Blend | `pcb` | WooCommerce | `dealalerts/sites/pcb.py` |
+| Cigora (disabled) | `cigora` | Salesforce Commerce | `dealalerts/sites/cigora.py` |
+| Cigar Circus | `cigarcircus` | Odoo | `dealalerts/sites/cigarcircus.py` |
 
 All of these use `core.py` for fetching, rules, history and options.
-Stores on a platform with no shared module keep their page reading in their
-own script and plug into `core.run()` with a small store class.
+Stores on a platform with no shared module keep their page reading in a
+module under `dealalerts/sites/` and plug into `core.run()` with a small
+store class.
 
 Cigar Circus shows no "was" or MSRP price, so anything in its clearance
 categories at or under `--max-price` is emailed (marked `on clearance`),
@@ -104,28 +151,31 @@ its Deals category (or a brand subcategory beneath it) at or under
 `--max-price` is emailed, marked `on the deals page`, along with price
 drops. That is the `deal_categories` setting in `dealalerts/woocommerce.py`.
 
+Federal Cigar answers GitHub's servers with a bot check (HTTP 202), so it
+runs on the home PC.
+
 Cigar Outlet prices its whole store at about half of MSRP, so nearly
-everything in stock at or under `--max-price` qualifies. Oxford Cigar
-Company's sale prices are mostly about 10% off, so its alert is quiet
-until a markdown reaches `--min-discount`.
+everything in stock at or under `--max-price` qualifies. Most of Oxford
+Cigar Company's sale prices are about 10% off; a dozen or so items reach
+`--min-discount`.
 
 2 Guys Cigars (2guyscigars.com) has no alert: it shows a single price per
 item, with no MSRP or sale price to measure a discount against.
 
-Runs are spread from about 7 AM to 7 PM Denver time, one every 45 minutes or
-so, with the three home-runner jobs far enough apart not to queue behind
-each other. Cron times are UTC, so every run is an hour later in summer.
+The home-PC stores are listed far apart in `stores.yml` so they don't queue
+behind each other.
 
-Still standalone, because they work differently (they send the same
-email through `emailfmt.py`):
+Still on their own scripts, because they work differently (they send the
+same email through `emailfmt.py`). Hiland's and Cigar Place are listed in
+`stores.yml` for their run time only:
 
 - `hilands_crawl.py` (Hiland's): settings in `config.yml`, pack-size filter,
   CSV reports in `data/` (not emailed), emails on any discount change.
-- `cigarplace_scraper.py` (Cigarplace): drives a real browser (Playwright)
+- `cigarplace_scraper.py` (Cigar Place): drives a real browser (Playwright)
   and can check star ratings.
 - `scraper.py` (Smoking Hub): reads a deals blog with coupon codes, not a
-  store's prices. **Disabled**: its workflow has no schedule (manual runs
-  only) and it keeps its own email.
+  store's prices. **Disabled**: it isn't in `stores.yml`, its workflow has
+  no schedule (manual runs only) and it keeps its own email.
 
 ## When a site blocks GitHub
 
@@ -133,24 +183,27 @@ email through `emailfmt.py`):
 fingerprint (`curl_cffi`), then a real Chrome browser (`playwright`). The
 first that works is used for the rest of the run. The log's 403 line names
 the blocker (e.g. `server=cloudflare cf-mitigated=challenge`). On GitHub's
-servers a workflow only gets the real-browser step if it installs
-`playwright` and runs the script under `xvfb-run`.
+servers the real-browser step needs `playwright` installed and the script
+run under `xvfb-run`, which the cloud job doesn't do. A site that needs it
+goes on the home PC instead (`runner: home`).
 
 Cigora, Perfect Cigar Blend and Hiland's block GitHub's servers outright
 (Cloudflare challenges even a real browser there), so they run on the home
-runner. (Cigora is currently disabled: its workflow has no schedule.)
+runner. (Cigora is currently disabled: `enabled: false` in `stores.yml`.)
 
-Perfect Cigar Blend still challenged that browser, so its workflow also
-sets `DEALALERTS_STEALTH=1` (drive Chrome with Patchright, which hides the
+Perfect Cigar Blend still challenged that browser, so its `env` in
+`stores.yml` sets `DEALALERTS_STEALTH=1` (drive Chrome with Patchright, which hides the
 signs of automation) and `DEALALERTS_PROFILE` (keep Chrome's profile, and
 Cloudflare's clearance cookie, between runs in the runner's tool folder,
 `pcb-chrome-profile`). See `dealalerts/browser.py`. Any other store can
-use the same two settings.
+use the same two settings in its own `env`.
 
 ## Home runner
 
-Cigora (disabled), Perfect Cigar Blend, Hiland's and Smoke Inn run on a Windows PC at home, through a
-GitHub self-hosted runner labelled `home-cigars`. Their workflows say
+Stores with `runner: home` in `stores.yml` (Perfect Cigar Blend, Smoke Inn,
+Federal Cigar, Hiland's, and Cigora when enabled) run on a Windows PC at
+home, through a GitHub self-hosted runner labelled `home-cigars`. The
+"home" job in `deal_alerts.yml` and Hiland's workflow say
 `runs-on: [self-hosted, Windows, home-cigars]`; nothing else runs there.
 
 One-time setup on the PC:
@@ -172,8 +225,8 @@ One-time setup on the PC:
    - run as a service: `Y`
    - service account: press Enter (`NT AUTHORITY\NETWORK SERVICE`)
 5. Back on the Runners page the runner should show **Idle**.
-6. Actions tab: run **Cigora deal alert** and **Perfect Cigar Blend deal
-   alert** once by hand and check the logs.
+6. Actions tab: run **Deal alerts** once by hand with the store key `pcb`
+   and `--dry-run`, and check the log.
 
 The PC must be on and awake when the runs are due (they wait otherwise).
 Never add a `pull_request` trigger to a workflow that runs on this runner:
@@ -192,20 +245,27 @@ Troubleshooting:
 1. Find the platform. View the page source: `bigcommerce.stencil` or
    `cdn11.bigcommerce.com` means BigCommerce; `cdn.shopify.com` or
    `/collections/.../products/` URLs mean Shopify.
-2. Copy the script of a store on the same platform and change its settings:
-   name, site address, history file, and deal pages (BigCommerce) or
-   collections (Shopify).
-3. Copy its workflow in `.github/workflows/`, change the names, and give it a
-   free time slot.
-4. Run it once from the Actions tab and check the log.
+   `wp-content` with `/product/` URLs usually means WooCommerce.
+2. Copy the `stores.yml` entry of a store on the same platform and change
+   its key, name, site address, and deal pages (BigCommerce) or collections
+   (Shopify). Where you put it in the list decides its time of day.
+3. Try it: `python deal_alert.py <key> --dry-run`, or from the Actions tab
+   (Deal alerts > Run workflow, with the key and `--dry-run`).
 
-A store on a platform with no shared module needs a store class with a
-`scan(session, args)` method that returns its items; see `pcb_deal_alert.py`
-for a short example. Everything else is shared. If a second store on that
-platform comes along, move the page reading into a module next to
-`bigcommerce.py`.
+No script or workflow is needed. If the site turns out to block GitHub's
+servers, add `runner: home`.
 
-## Options every store script takes
+A store on a platform with no shared module needs a module in
+`dealalerts/sites/` defining `STORE`, an object with a
+`scan(session, args)` method that returns its items; see
+`dealalerts/sites/pcb.py` for a short example. Its entry then says
+`platform: custom` and `module: <name>`. Everything else is shared. If a
+second store on that platform comes along, move the page reading into a
+module next to `bigcommerce.py`.
+
+## Options every store takes
+
+After the store key, e.g. `python deal_alert.py cigarking --dry-run`:
 
     --min-discount 30 --max-price 150     main rule
     --alt-min-discount 25 --alt-min-price 100 --alt-max-price 150

@@ -1,10 +1,9 @@
 name: Cigarplace Deal Scraper
+# No schedule here: deal_alerts.yml starts it at the time stores.yml gives
+# Cigar Place. It can also be run by hand from the Actions tab.
 on:
-  schedule:
-    # 7:13 AM Denver in winter (MST), 8:13 AM in summer (MDT). Cron is UTC.
-    - cron: "13 14 * * *"
   workflow_dispatch:
-  workflow_call:   # started by deal_alerts.yml at the time set in stores.yml
+  workflow_call:
 jobs:
   scrape:
     runs-on: ubuntu-latest

@@ -1,6 +1,5 @@
-#!/usr/bin/env python3
 """
-smokeinn_deal_alert.py - email new deals from smokeinn.com.
+smokeinn.py - reads deals from smokeinn.com.
 
 Smoke Inn runs on Miva Merchant. The page-reading below is specific to its
 pages; fetching, deal rules, sent history, email and the command line are
@@ -11,20 +10,19 @@ price and "Save X%". With --full-catalog it also scans every brand line
 page from the Big List of Brands (~1000 pages), where an MSRP / Save X%
 line only appears on discounted sizes.
 
-    python smokeinn_deal_alert.py --dry-run
-    python smokeinn_deal_alert.py --min-discount 30 --max-price 150 --full-catalog
-    python smokeinn_deal_alert.py --full-catalog --max-lines 20     # quick test
+    python deal_alert.py smokeinn --dry-run
+    python deal_alert.py smokeinn --full-catalog
+    python deal_alert.py smokeinn --full-catalog --max-lines 20     # quick test
 """
 
 import re
 import time
-from pathlib import Path
 from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
 
-from dealalerts.core import fetch, run
+from dealalerts.core import fetch
 
 BASE_URL = "https://www.smokeinn.com"
 CLEARANCE_URL = f"{BASE_URL}/Clearance/"
@@ -225,7 +223,7 @@ def scrape_brand_lines(session: requests.Session, max_lines: int | None = None) 
 
 class SmokeInnStore:
     name = "Smoke Inn"
-    history_file = Path(__file__).parent / "smokeinn_sent_history.json"
+    history_file = None   # set from stores.yml
     defaults = {"min_discount": 30, "max_price": 150, "delay": 1.0}
 
     def add_arguments(self, p):
@@ -263,6 +261,3 @@ class SmokeInnStore:
 
 
 STORE = SmokeInnStore()
-
-if __name__ == "__main__":
-    run(STORE)

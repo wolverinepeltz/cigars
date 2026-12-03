@@ -1,6 +1,5 @@
-#!/usr/bin/env python3
 """
-cigarcircus_deal_alert.py - email new deals from cigarcircus.com.
+cigarcircus.py - reads deals from cigarcircus.com.
 
 Cigar Circus runs on Odoo. The page reading below is specific to its shop
 grid; fetching, deal rules, sent history, email and the command line are
@@ -18,20 +17,19 @@ deal:
 
 Listing prices are the cheapest size ("From: $45.60"), usually a 5 pack.
 
-    python cigarcircus_deal_alert.py --dry-run
-    python cigarcircus_deal_alert.py --max-pages 1       # quick test
-    python cigarcircus_deal_alert.py --no-catalog        # clearance only
+    python deal_alert.py cigarcircus --dry-run
+    python deal_alert.py cigarcircus --max-pages 1       # quick test
+    python deal_alert.py cigarcircus --no-catalog        # clearance only
 """
 
 import re
 import time
-from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
 
-from dealalerts.core import discount, fetch, run
+from dealalerts.core import discount, fetch
 
 BASE_URL = "https://www.cigarcircus.com"
 
@@ -183,7 +181,7 @@ def extract_products(soup, clearance):
 
 class CigarCircusStore:
     name = "Cigar Circus"
-    history_file = Path(__file__).parent / "cigarcircus_sent_history.json"
+    history_file = None   # set from stores.yml
     defaults = {"min_discount": 30, "max_price": 150, "delay": 1.5}
 
     # The whole catalog is roughly 1,500 cigars; a run past this is looping.
@@ -232,6 +230,3 @@ class CigarCircusStore:
 
 
 STORE = CigarCircusStore()
-
-if __name__ == "__main__":
-    run(STORE)

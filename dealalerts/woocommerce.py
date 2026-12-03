@@ -176,6 +176,8 @@ class WooCommerceStore:
                   store's own regular price) or "MSRP"
     skip_categories  extra words in category slugs that mean "not a cigar"
                   at this store, e.g. {"swag", "coffee"}
+    skip_names    extra whole words in product names that mean the same,
+                  e.g. {"hat", "mug"}, for swag filed under a cigar brand
     size_attributes  product attributes added to the size label, e.g.
                   ("Size", "Cigar Count") for a store that keeps the
                   dimensions and pack count there instead of in the name
@@ -187,7 +189,8 @@ class WooCommerceStore:
     """
 
     def __init__(self, name, base_url, history_file, defaults=None, ref_label="was",
-                 skip_categories=(), size_attributes=(), strip_labels=False,
+                 skip_categories=(), skip_names=(), size_attributes=(),
+                 strip_labels=False,
                  deal_categories=(), deal_label="on the deals page"):
         self.name = name
         self.base_url = base_url.rstrip("/")
@@ -195,6 +198,7 @@ class WooCommerceStore:
         self.defaults = defaults or {}
         self.ref_label = ref_label
         self.skip_words = SKIP_CATEGORY_WORDS | {w.lower() for w in skip_categories}
+        self.skip_names = {w.lower() for w in skip_names}
         self.size_attributes = tuple(size_attributes)
         self.strip_labels = strip_labels
         self.deal_categories = {c.lower() for c in deal_categories}
@@ -231,6 +235,11 @@ class WooCommerceStore:
             grew = bool(more)
             ids |= more
         return ids
+
+    def not_a_cigar(self, name, slugs):
+        return bool(is_accessory(slugs, self.skip_words)
+                    or NON_CIGAR_NAME_RE.search(name)
+                    or self.skip_names & set(re.findall(r"[a-z']+", name.lower())))
 
     def size_of(self, product, parent=None):
         """The variation's label plus any size_attributes not already in it."""
@@ -272,8 +281,7 @@ class WooCommerceStore:
             return self.deal_label if category_ids(product) & deal_ids else None
 
         for p in self.listing(session, "simple", args.max_pages, args.delay):
-            if (is_accessory(category_slugs(p), self.skip_words)
-                    or NON_CIGAR_NAME_RE.search(clean(p.get("name")))):
+            if self.not_a_cigar(clean(p.get("name")), category_slugs(p)):
                 skipped += 1
                 continue
             item = to_item(p, self.ref_label, size=self.size_of(p),
@@ -291,8 +299,7 @@ class WooCommerceStore:
         for v in self.listing(session, "variation", args.max_pages, args.delay):
             parent = parents.get(v.get("parent"), {})
             name = clean(v.get("name") or parent.get("name"))
-            if (is_accessory(category_slugs(parent), self.skip_words)
-                    or NON_CIGAR_NAME_RE.search(name)):
+            if self.not_a_cigar(name, category_slugs(parent)):
                 skipped += 1
                 continue
             item = to_item(v, self.ref_label, brand=brand_of(parent, name),

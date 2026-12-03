@@ -6,7 +6,7 @@ Shared pieces every deal alert needs, whatever platform the store runs on:
     History        the <store>_sent_history.json file: what's been emailed,
                    and which deals are currently live
     send_email()   the Gmail alert (built in emailfmt.py)
-    run()          the command line every store script shares
+    run()          the command line every store shares (through deal_alert.py)
 
 A store plugs in by providing a Store object (see bigcommerce.py and
 shopify.py) with:

@@ -23,8 +23,8 @@ core_categories, deal_categories, ...); see the class in dealalerts/.
 
 Platforms
     shopify, bigcommerce, woocommerce   read entirely from settings
-    custom     page reading lives in a module (module: smokeinn_deal_alert)
-               that defines STORE; rules, timing and options come from here
+    custom     page reading lives in dealalerts/sites/ (module: smokeinn),
+               which defines STORE; rules, timing and options come from here
     workflow   has its own script and workflow file (workflow: hilands);
                only its timing comes from here
 """
@@ -48,7 +48,7 @@ RULE_KEYS = ("min_discount", "max_price", "alt_min_discount", "alt_min_price",
 COMMON_KEYS = set(RULE_KEYS) | {
     "name", "platform", "enabled", "runner", "timeout", "run_at", "args",
     "env", "history_file", "module", "workflow", "base_url"}
-SET_KEYS = {"skip_types", "skip_categories"}   # written as lists in YAML
+SET_KEYS = {"skip_types", "skip_categories", "skip_names"}   # written as lists in YAML
 MAX_TRIES = 2   # a failed run is tried once more
 
 
@@ -94,7 +94,8 @@ def build_store(key, store_cfg):
                          f"({store_cfg.get('workflow')}); stores.yml only sets "
                          "when it runs.")
     if platform == "custom":
-        store = importlib.import_module(store_cfg["module"]).STORE
+        store = importlib.import_module(
+            f"dealalerts.sites.{store_cfg['module']}").STORE
         store.name = store_cfg["name"]
         store.history_file = history
         store.defaults = {**getattr(store, "defaults", {}), **rules}

@@ -92,9 +92,10 @@ stores:
     name: Oxford Cigar Company
     platform: woocommerce
     base_url: https://oxfordcigarcompany.com
-    # Sale prices are mostly about 10% off, so this is quiet at 30%.
+    # Most sale prices are about 10% off; a dozen or so items reach 30%.
     skip_categories: [swag, coffee, mugs, hats, shirts, membership, memberships,
                       humidification, gift, torches, cases, boveda]
+    skip_names: [hat, hats, mug, mugs, coffee]   # swag filed under a brand
 
   coronacigar:
     name: Corona Cigar
@@ -113,6 +114,7 @@ stores:
     name: Federal Cigar
     platform: woocommerce
     base_url: https://federalcigar.com
+    runner: home                    # answers GitHub's servers with a bot check (HTTP 202)
     # No "was" or MSRP price: anything under the Deals category (or a brand
     # subcategory beneath it) at or under max_price is a deal.
     deal_categories: [deals]
@@ -123,7 +125,7 @@ stores:
   cigarcircus:
     name: Cigar Circus
     platform: custom                # Odoo; page reading in the module
-    module: cigarcircus_deal_alert
+    module: cigarcircus
     timeout: 20
 
   thorscigarvault:
@@ -144,7 +146,7 @@ stores:
   smokeinn:
     name: Smoke Inn
     platform: custom                # Miva; page reading in the module
-    module: smokeinn_deal_alert
+    module: smokeinn
     runner: home                    # smokeinn.com doesn't answer GitHub's servers
     timeout: 60
     delay: 1.0
@@ -203,7 +205,7 @@ stores:
   pcb:
     name: Perfect Cigar Blend
     platform: custom                # WooCommerce pages read in the module
-    module: pcb_deal_alert
+    module: pcb
     runner: home                    # Cloudflare challenges GitHub's servers
     timeout: 60
     env:
@@ -232,6 +234,6 @@ stores:
     name: Cigora
     enabled: false                  # off; set true to schedule it again
     platform: custom                # Salesforce Commerce; page reading in the module
-    module: cigora_deal_alert
+    module: cigora
     runner: home
     timeout: 60

@@ -1,14 +1,15 @@
 """
 Shared building blocks for the cigar deal alerts.
 
-    core.py         fetching, deal rules, sent history, email, command line
-    bigcommerce.py  stores on BigCommerce (Cigar King, Cigars N Cigars, Corona)
-    shopify.py      stores on Shopify (GT Cigars, Cigars Boston, TC Cigar,
-                    Cigar Federation, Cigars Direct, iHeartCigars, Mr. Bundles)
-    woocommerce.py  stores on WooCommerce (Cigar Country, NH Cigars, Oaks Cigar)
+    config.py       reads stores.yml: builds each store and works out the schedule
+    core.py         fetching, deal rules, sent history, command line
+    emailfmt.py     the email every store sends
+    bigcommerce.py  stores on BigCommerce
+    shopify.py      stores on Shopify
+    woocommerce.py  stores on WooCommerce
+    sites/          stores that need their own page reading (Smoke Inn,
+                    Perfect Cigar Blend, Cigar Circus, Cigora)
 
-Smoke Inn, Perfect Cigar Blend and Cigora read their own pages in their
-scripts and use core.py for everything else.
-
-A store script is just its settings plus run(); see README.md.
+Every store is an entry in stores.yml and runs through deal_alert.py; see
+README.md.
 """

@@ -1,6 +1,5 @@
-#!/usr/bin/env python3
 """
-cigora_deal_alert.py - email new deals from cigora.com.
+cigora.py - reads deals from cigora.com.
 
 Cigora runs on Salesforce Commerce Cloud (no public product API). The
 page-reading below is specific to its category listings (24 per page,
@@ -11,21 +10,20 @@ Cigora bot-protects aggressively: requests from some IPs (including GitHub
 Actions runners) get HTTP 403, while the same code often works from a home
 connection.
 
-    python cigora_deal_alert.py --dry-run
-    python cigora_deal_alert.py --min-discount 30 --max-price 150
-    python cigora_deal_alert.py --category samplers
-    python cigora_deal_alert.py --max-pages 5        # quick test
+    python deal_alert.py cigora --dry-run
+    python deal_alert.py cigora
+    python deal_alert.py cigora --category samplers
+    python deal_alert.py cigora --max-pages 5        # quick test
 """
 
 import re
 import time
-from pathlib import Path
 from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
 
-from dealalerts.core import fetch, run
+from dealalerts.core import fetch
 
 BASE_URL = "https://www.cigora.com"
 CATEGORY = "cigars"                      # /category/<name>/
@@ -155,7 +153,7 @@ def _extract_products(soup: BeautifulSoup) -> list[dict]:
 
 class CigoraStore:
     name = "Cigora"
-    history_file = Path(__file__).parent / "cigora_sent_history.json"
+    history_file = None   # set from stores.yml
     defaults = {"min_discount": 30, "max_price": 150, "delay": 1.5}
 
     def add_arguments(self, p):
@@ -212,6 +210,3 @@ class CigoraStore:
 
 
 STORE = CigoraStore()
-
-if __name__ == "__main__":
-    run(STORE)
