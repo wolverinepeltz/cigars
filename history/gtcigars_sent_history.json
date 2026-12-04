@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 2433
+    "last_examined": 2435
   },
   "https://gtcigars.com/products/601-green-label-oscuro?variant=50534758154528": {
     "price": 135.24,
@@ -810,7 +810,7 @@
   "https://gtcigars.com/products/oliva-serie-v-melanio?variant=50413612532000": {
     "price": 91.99,
     "discount": 39.1,
-    "active": true
+    "active": false
   },
   "https://gtcigars.com/products/oliva-serie-v-melanio?variant=50413612564768": {
     "price": 116.99,
@@ -835,7 +835,7 @@
   "https://gtcigars.com/products/oliva-serie-v-melanio?variant=50413612695840": {
     "price": 133.99,
     "discount": 39.1,
-    "active": true
+    "active": false
   },
   "https://gtcigars.com/products/oliva-serie-v-plus-ashtray-deal?variant=68210683248928": {
     "price": 79.99,
