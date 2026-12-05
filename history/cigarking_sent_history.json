@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 5368
+    "last_examined": 5130
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -10,7 +10,7 @@
   "https://www.cigarking.com/95-rated-worlds-best-sampler-assorted-sizes-16-pack/": {
     "price": 109.95,
     "discount": 54.2,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/acid-nasty-maduro-4x52-10-pack/": {
     "price": 58.33,
@@ -25,12 +25,12 @@
   "https://www.cigarking.com/aging-room-core-connecticut-andante-7x50-5-pack/": {
     "price": 34.05,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/aging-room-la-boheme-poeta-robusto-5-7x54-pack-15/": {
     "price": 131.27,
     "discount": 70.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/aj-fernandez-amar-gordo-6x60-5-pack/": {
     "price": 39.55,
@@ -120,11 +120,16 @@
   "https://www.cigarking.com/aj-fernandez-habana-leon-serie-f-2000-torpedo-bp-5-5x52-8-pack/": {
     "price": 49.95,
     "discount": 37.6,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/aj-fernandez-havana-soul-flight-assorted-sizes-6-pack-flash-sale/": {
     "price": 49.0,
     "discount": 37.2,
+    "active": true
+  },
+  "https://www.cigarking.com/aj-fernandez-heirloom-collection-flight-6x52-12-pack/": {
+    "price": 99.95,
+    "discount": 44.5,
     "active": true
   },
   "https://www.cigarking.com/aj-fernandez-new-world-belicoso-5-5x55-box-21/": {
@@ -380,7 +385,7 @@
   "https://www.cigarking.com/cavalier-geneve-white-series-diplomate-5-5x56-10-pack-33-off-retail-free-shipping-on-your-entire-order/": {
     "price": 66.95,
     "discount": 33.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/cigar-king-gold-series-by-pdr-toro-6x54-box-20/": {
     "price": 79.95,
@@ -723,6 +728,11 @@
     "active": true
   },
   "https://www.cigarking.com/copy-of-aj-fernandez-new-world-double-corona-7-5x55-box-21-free-deck-of-cigar-king-playing-cards-jroa/": {
+    "price": 121.97,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://www.cigarking.com/copy-of-aj-fernandez-new-world-gordo-6x58-box-21-ckoq/": {
     "price": 121.97,
     "discount": 50.0,
     "active": true
@@ -1075,27 +1085,27 @@
   "https://www.cigarking.com/copy-of-la-aurora-preferidos-ruby-maduro-double-perfecto-5x54-10-pack-1/": {
     "price": 128.95,
     "discount": 57.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-leaf-by-oscar-connecticut-toro-6x52-pack-10-dxxa/": {
     "price": 97.95,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-leaf-by-oscar-corojo-toro-6x52-pack-10-owxo/": {
     "price": 97.95,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-leaf-by-oscar-maduro-toro-6x52-pack-10-pk63/": {
     "price": 97.95,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-leaf-by-oscar-sumatra-toro-6x52-pack-10-5w8q/": {
     "price": 97.95,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-macanudo-inspirado-green-churchill-7x48-box-25/": {
     "price": 122.49,
@@ -1660,22 +1670,22 @@
   "https://www.cigarking.com/copy-of-the-oscar-habano-corona-5-2x44-box-11/": {
     "price": 74.95,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-the-oscar-habano-robusto-5x50-box-11/": {
     "price": 82.5,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-the-oscar-habano-sixty-gordo-6x60-box-11/": {
     "price": 94.95,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-the-oscar-habano-toro-6x52-box-11/": {
     "price": 87.5,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-the-oscar-maduro-corona-5-2x44-box-11/": {
     "price": 91.87,
@@ -1690,12 +1700,12 @@
   "https://www.cigarking.com/copy-of-the-oscar-maduro-sixty-gordo-6x60-box-11/": {
     "price": 118.32,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-the-oscar-maduro-toro-6x52-box-11/": {
     "price": 108.58,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-trinidad-espiritu-no-1-toro-6x54-15-pack/": {
     "price": 98.95,
@@ -1980,7 +1990,7 @@
   "https://www.cigarking.com/el-septimo-geneva-the-7-collection-red-robusto-extra-5x54-10-pack/": {
     "price": 89.95,
     "discount": 73.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/el-septimo-the-culinary-arts-collection-spain-rioja-5x54-10-pack/": {
     "price": 84.95,
@@ -1995,7 +2005,7 @@
   "https://www.cigarking.com/eric-s-drew-estate-deadwood-tobacco-co-sampler-assorted-sizes-10-pack-free-deadwood-cutter-40-value/": {
     "price": 89.95,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/espinosa-knuckle-sandwich-habano-robusto-j-5x52-10-pack-32-off-free-shipping/": {
     "price": 84.95,
@@ -2005,7 +2015,7 @@
   "https://www.cigarking.com/five-star-selection-sampler-assorted-sizes-24-cigars/": {
     "price": 149.95,
     "discount": 43.4,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/gran-habano-20th-anniversary-edicion-limitada-el-desafio-gran-robusto-6x54-5-pack/": {
     "price": 55.61,
@@ -2050,7 +2060,7 @@
   "https://www.cigarking.com/havana-heritage-sampler-assorted-sizes-20-pack/": {
     "price": 129.95,
     "discount": 57.9,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/herrera-esteli-norteno-robusto-grande-5-2x52-10-pack/": {
     "price": 62.7,
@@ -2652,10 +2662,15 @@
     "discount": 76.5,
     "active": true
   },
+  "https://www.cigarking.com/la-aurora-ruby-maduro-double-perfecto-5x54-10-pack/": {
+    "price": 128.95,
+    "discount": 57.0,
+    "active": true
+  },
   "https://www.cigarking.com/la-gloria-cubana-versus-la-aroma-de-cuba-assorted-sizes-20-pack/": {
     "price": 89.95,
     "discount": 55.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/macanudo-gold-crystal-no-tubes-5-5x50-5-pack/": {
     "price": 44.97,
@@ -2845,7 +2860,7 @@
   "https://www.cigarking.com/marvelous-mild-masterpieces-assorted-sizes-20-pack/": {
     "price": 119.95,
     "discount": 59.6,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/montecristo-ciudad-de-musica-robusto-5x50-box-20/": {
     "price": 142.68,
@@ -2870,7 +2885,7 @@
   "https://www.cigarking.com/montecristo-platinum-sampler-assorted-sizes-15-pack/": {
     "price": 134.39,
     "discount": 58.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/my-father-flor-de-las-antillas-maduro-robusto-4-5x50-10-pack/": {
     "price": 77.74,
@@ -2900,12 +2915,12 @@
   "https://www.cigarking.com/nicaraguan-hall-of-flame-sampler-assorted-sizes-20-pack/": {
     "price": 139.95,
     "discount": 48.2,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/oliva-big-70-inflation-buster-assorted-sizes-25-cigars/": {
     "price": 107.95,
     "discount": 70.6,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/oliva-connecticut-reserve-double-toro-6x60-box-10/": {
     "price": 87.75,
@@ -3130,17 +3145,17 @@
   "https://www.cigarking.com/oliva-serie-v-paradise-sampler-assorted-sizes-20-cigars/": {
     "price": 119.95,
     "discount": 61.9,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/olympic-rings-le-grande-especial-sampler-assorted-sizes-5-cigars/": {
     "price": 79.95,
     "discount": 36.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/pepin-garcia-94-97-rated-elite-cigar-selection-assorted-sizes-15-pack/": {
     "price": 138.95,
     "discount": 36.8,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-aging-room-quattro-nicaragua-vibrato-vs-avo-syncro-nicaragua-special-toro-assorted-sizes-8-pack/": {
     "price": 79.95,
@@ -3175,7 +3190,7 @@
   "https://www.cigarking.com/premium-8-racks-don-s-warehouse-mashup-assorted-sizes-8-pack/": {
     "price": 69.95,
     "discount": 53.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-drew-estate-java-latte-by-drew-estate-robusto-vs-drew-estate-deadwood-dominicana-toro-assorted-sizes-8-pack/": {
     "price": 79.95,
