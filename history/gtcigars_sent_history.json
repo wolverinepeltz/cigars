@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 2435
+    "last_examined": 2451
   },
   "https://gtcigars.com/products/601-green-label-oscuro?variant=50534758154528": {
     "price": 135.24,
@@ -85,7 +85,7 @@
   "https://gtcigars.com/products/aj-fernandez-enclave?variant=50419192987936": {
     "price": 79.99,
     "discount": 60.0,
-    "active": true
+    "active": false
   },
   "https://gtcigars.com/products/aj-fernandez-last-call-maduro?variant=50419014598944": {
     "price": 79.99,
@@ -347,6 +347,11 @@
     "discount": 43.0,
     "active": false
   },
+  "https://gtcigars.com/products/camacho-sampler?variant=51363818406176": {
+    "price": 28.99,
+    "discount": 31.0,
+    "active": true
+  },
   "https://gtcigars.com/products/cao-brazilia-tin-mini-cigarillos-3-5x20?variant=52250665419040": {
     "price": 70.99,
     "discount": 33.0,
@@ -597,6 +602,21 @@
     "discount": null,
     "active": false
   },
+  "https://gtcigars.com/products/my-father-humidity-5pk-sampler-ii?variant=52157569466656": {
+    "price": 22.99,
+    "discount": 39.5,
+    "active": true
+  },
+  "https://gtcigars.com/products/my-father-humidity-sampler-pack-i?variant=52157567992096": {
+    "price": 22.99,
+    "discount": 39.5,
+    "active": true
+  },
+  "https://gtcigars.com/products/my-father-humidity-sampler-pack-iii?variant=52157570973984": {
+    "price": 22.99,
+    "discount": 39.5,
+    "active": true
+  },
   "https://gtcigars.com/products/nub-cameroon-by-oliva?variant=51024368206112": {
     "price": 118.99,
     "discount": 43.1,
@@ -842,6 +862,11 @@
     "discount": 64.2,
     "active": false
   },
+  "https://gtcigars.com/products/oliva-serie-v-sampler?variant=68816310173984": {
+    "price": 49.99,
+    "discount": 35.1,
+    "active": true
+  },
   "https://gtcigars.com/products/oliva-serie-v?variant=50425420972320": {
     "price": 104.99,
     "discount": 39.3,
@@ -981,6 +1006,11 @@
     "price": 102.99,
     "discount": 25.9,
     "active": false
+  },
+  "https://gtcigars.com/products/punch-fresh-pack-sampler?variant=51363817128224": {
+    "price": 23.99,
+    "discount": 31.4,
+    "active": true
   },
   "https://gtcigars.com/products/saint-luis-rey-original?variant=51158770975008": {
     "price": 148.99,
