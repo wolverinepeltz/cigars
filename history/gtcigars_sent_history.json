@@ -605,17 +605,17 @@
   "https://gtcigars.com/products/my-father-humidity-5pk-sampler-ii?variant=52157569466656": {
     "price": 22.99,
     "discount": 39.5,
-    "active": true
+    "active": false
   },
   "https://gtcigars.com/products/my-father-humidity-sampler-pack-i?variant=52157567992096": {
     "price": 22.99,
     "discount": 39.5,
-    "active": true
+    "active": false
   },
   "https://gtcigars.com/products/my-father-humidity-sampler-pack-iii?variant=52157570973984": {
     "price": 22.99,
     "discount": 39.5,
-    "active": true
+    "active": false
   },
   "https://gtcigars.com/products/nub-cameroon-by-oliva?variant=51024368206112": {
     "price": 118.99,
