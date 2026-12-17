@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 283
+    "last_examined": 285
   },
   "https://cigaroutlet.com/product/aging-room-quattro-nicaragua-concerto-espressivo/?attribute_pa_cigar-count=20ct-box": {
     "price": 148.4,
@@ -15,7 +15,7 @@
   "https://cigaroutlet.com/product/aging-room-quattro-nicaragua-concerto-maestro/?attribute_pa_cigar-count=10ct-box": {
     "price": 74.75,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://cigaroutlet.com/product/aging-room-quattro-nicaragua-espressivo/?attribute_pa_cigar-count=20ct-box": {
     "price": 148.4,
@@ -25,7 +25,7 @@
   "https://cigaroutlet.com/product/aging-room-quattro-nicaragua-impromtu/?attribute_pa_cigar-count=10ct-box": {
     "price": 85.4,
     "discount": 50.0,
-    "active": false
+    "active": true
   },
   "https://cigaroutlet.com/product/aging-room-quattro-nicaragua-sonata-espressivo/?attribute_pa_cigar-count=20ct-box": {
     "price": 148.4,
@@ -82,6 +82,16 @@
     "discount": 57.6,
     "active": true
   },
+  "https://cigaroutlet.com/product/fratello-bianco-event-pack-combo/": {
+    "price": 40.0,
+    "discount": 73.3,
+    "active": true
+  },
+  "https://cigaroutlet.com/product/fratello-classico-event-pack-combo/": {
+    "price": 40.0,
+    "discount": 73.3,
+    "active": true
+  },
   "https://cigaroutlet.com/product/hoyo-de-monterrey-excalibur-no-v-2/?attribute_pa_cigar-count=20ct-box": {
     "price": 100.9,
     "discount": 50.0,
@@ -130,12 +140,12 @@
   "https://cigaroutlet.com/product/la-gloria-cubana-spirit-of-the-lady-churchill/?attribute_pa_cigar-count=20ct-box": {
     "price": 149.9,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://cigaroutlet.com/product/la-palina-125-anos-gran-robusto/?attribute_pa_cigar-count=10ct-box": {
     "price": 120.0,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://cigaroutlet.com/product/macanudo-inspirado-gift-set/": {
     "price": 22.49,
@@ -144,6 +154,16 @@
   },
   "https://cigaroutlet.com/product/montecristo-classic-collection-toro-5pk/": {
     "price": 45.37,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://cigaroutlet.com/product/oliva-serie-v-melanio-maduro-no-4-2/?attribute_pa_cigar-count=10ct-box": {
+    "price": 61.92,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://cigaroutlet.com/product/oliva-serie-v-melanio-toro-2/?attribute_pa_cigar-count=10ct-box": {
+    "price": 96.31,
     "discount": 50.0,
     "active": true
   },
@@ -194,6 +214,11 @@
   },
   "https://cigaroutlet.com/product/undercrown-shade-limited-edition-suprema/": {
     "price": 125.0,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://cigaroutlet.com/product/undercrown-sun-grown-dojo-dogma-box-pressed-robusto/": {
+    "price": 122.4,
     "discount": 50.0,
     "active": true
   }
