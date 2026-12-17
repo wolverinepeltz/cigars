@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 6010
+    "last_examined": 6014
   },
   "https://www.smokeinn.com/AVO-XO-Maestoso-5-Pack.html": {
     "price": 42.5,
@@ -145,7 +145,7 @@
   "https://www.smokeinn.com/Cavalier-Geneve-Inner-Circle-Petit-Robusto-5-Pack-SKU3641511.html": {
     "price": 68.0,
     "discount": 53,
-    "active": true
+    "active": false
   },
   "https://www.smokeinn.com/Chazz-Palminteri-s-A-Bronx-Tale-Toro-5-Pack-Clearance.html": {
     "price": 49.95,
@@ -305,7 +305,7 @@
   "https://www.smokeinn.com/La-Palina-Black-Gordo-5-Pack.html": {
     "price": 31.0,
     "discount": 48,
-    "active": true
+    "active": false
   },
   "https://www.smokeinn.com/La-Palina-Black-Robusto-5-Pack.html": {
     "price": 27.0,
@@ -330,12 +330,12 @@
   "https://www.smokeinn.com/La-Sirena-King-Poseidon-Gran-Toro-5-Pack-SKU3433611.html": {
     "price": 32.0,
     "discount": 49,
-    "active": true
+    "active": false
   },
   "https://www.smokeinn.com/La-Sirena-Mexican-Mermaid-Box-Pressed-Toro-5-Pack.html": {
     "price": 38.5,
     "discount": 49,
-    "active": true
+    "active": false
   },
   "https://www.smokeinn.com/La-Sirena-Mexican-Mermaid-Lancero-5-Pack.html": {
     "price": 38.5,
@@ -345,7 +345,7 @@
   "https://www.smokeinn.com/La-Sirena-Mexican-Mermaid-Robusto-5-Pack.html": {
     "price": 36.0,
     "discount": 49,
-    "active": true
+    "active": false
   },
   "https://www.smokeinn.com/La-Sirena-The-Prince-Robusto-5-Pack-SKU34336211.html": {
     "price": 27.0,
@@ -380,7 +380,7 @@
   "https://www.smokeinn.com/Maniac-Gran-Belicoso-5-Pack.html": {
     "price": 24.0,
     "discount": 44,
-    "active": true
+    "active": false
   },
   "https://www.smokeinn.com/Mas-Igneus-Ancho-5-Pack-Clearance.html": {
     "price": 33.5,
