@@ -85,12 +85,12 @@
   "https://cigaroutlet.com/product/fratello-bianco-event-pack-combo/": {
     "price": 40.0,
     "discount": 73.3,
-    "active": true
+    "active": false
   },
   "https://cigaroutlet.com/product/fratello-classico-event-pack-combo/": {
     "price": 40.0,
     "discount": 73.3,
-    "active": true
+    "active": false
   },
   "https://cigaroutlet.com/product/hoyo-de-monterrey-excalibur-no-v-2/?attribute_pa_cigar-count=20ct-box": {
     "price": 100.9,
