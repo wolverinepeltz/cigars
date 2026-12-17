@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 5646
+    "last_examined": 5628
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -235,7 +235,7 @@
   "https://www.cigarking.com/asasasspremium-8-racks-my-father-blue-toro-gordo-vs-aj-fernandez-cuban-diplomat-gordo-box-press-6x60-8-pack/": {
     "price": 79.95,
     "discount": 33.4,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/asylum-13-split-personality-gordo-6x60-5-pack-flash-sale/": {
     "price": 37.49,
@@ -245,6 +245,11 @@
   "https://www.cigarking.com/atabey-cigars-secret-motherload-flight-assorted-sizes-quantity-undisclosed/": {
     "price": 129.95,
     "discount": 35.0,
+    "active": true
+  },
+  "https://www.cigarking.com/avo-syncro-south-america-ritmo-special-toro-6x60-5-pack/": {
+    "price": 55.13,
+    "discount": 30.7,
     "active": true
   },
   "https://www.cigarking.com/bestselling-blends-sampler-assorted-sizes-20-pack/": {
@@ -435,12 +440,12 @@
   "https://www.cigarking.com/copy-of-aganorsa-leaf-supreme-leaf-royal-perfecto-vs-aj-fernandez-cuban-diplomat-toro-box-press-assorted-sizes-8-pack/": {
     "price": 69.95,
     "discount": 44.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-aganorsa-leaf-supreme-leaf-royal-perfecto-vs-aj-fernandez-havana-soul-toro-box-press-assorted-sizes-8-pack/": {
     "price": 69.95,
     "discount": 44.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-aj-fernandez-amar-gordo-6x60-5-pack-rpra/": {
     "price": 39.55,
@@ -895,12 +900,12 @@
   "https://www.cigarking.com/copy-of-cigar-king-celebrating-64-years-robusto-vs-atabey-sabios-assorted-sizes-8-pack/": {
     "price": 109.95,
     "discount": 50.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-cigar-king-celebrating-64-years-torpedo-vs-perdomo-legacy-connecticut-epicure-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-dbl-amarillo-churchill-6-7x50-box-20-zdai/": {
     "price": 109.2,
@@ -1425,12 +1430,12 @@
   "https://www.cigarking.com/copy-of-premium-8-racks-aj-fernandez-havana-soul-gordo-box-press-vs-montecristo-1935-edicion-diamante-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 55.6,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-premium-8-racks-e-p-carrillo-encore-majestic-vs-montecristo-white-rothschilde-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 44.9,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-premium-8-racks-montecristo-1935-anniversary-nicaragua-no-2-vs-rocky-patel-decade-torpedo-assorted-sizes-8-pack/": {
     "price": 79.95,
@@ -1440,22 +1445,22 @@
   "https://www.cigarking.com/copy-of-premium-8-racks-montecristo-nicaragua-toro-vs-oliva-serie-v-churchill-extra-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 48.8,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-premium-8-racks-my-father-blue-robusto-vs-aj-fernandez-cuban-diplomat-robusto-box-press-5x52-8-pack-kw1m/": {
     "price": 69.95,
     "discount": 33.4,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-premium-8-racks-my-father-blue-robusto-vs-aj-fernandez-havana-soul-robusto-box-press-5x52-8-pack/": {
     "price": 69.95,
     "discount": 33.4,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-premium-8-racks-my-father-blue-toro-gordo-vs-aj-fernandez-havana-soul-gordo-box-press-6x60-8-pack/": {
     "price": 79.95,
     "discount": 33.4,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-purofino-white-label-connecticut-churchill-7x50-5-pack/": {
     "price": 34.95,
@@ -2155,7 +2160,7 @@
   "https://www.cigarking.com/la-aurora-107-ecuador-belicoso-6-25x52-10-pack/": {
     "price": 82.5,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-107-ecuador-belicoso-6-25x52-box-20/": {
     "price": 137.5,
@@ -2190,7 +2195,7 @@
   "https://www.cigarking.com/la-aurora-107-ecuador-zepplin-4x64-10-pack/": {
     "price": 74.95,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-107-nicaragua-belicoso-6-25x52-box-20-y86g/": {
     "price": 134.38,
@@ -2535,7 +2540,7 @@
   "https://www.cigarking.com/la-aurora-preferido-diamond-no-2-tubos-double-perfecto-5x54-4-pack/": {
     "price": 69.95,
     "discount": 49.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-preferido-diamond-no-2-tubos-double-perfecto-5x54-box-8/": {
     "price": 109.95,
@@ -2560,7 +2565,7 @@
   "https://www.cigarking.com/la-aurora-preferido-emerald-no-2-tubos-double-perfecto-5x54-4-pack/": {
     "price": 69.95,
     "discount": 49.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-preferido-emerald-no-2-tubos-double-perfecto-5x54-box-8/": {
     "price": 109.95,
@@ -2570,7 +2575,7 @@
   "https://www.cigarking.com/la-aurora-preferido-gold-no-2-tubos-double-perfecto-5x54-4-pack/": {
     "price": 69.95,
     "discount": 49.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-preferido-gold-no-2-tubos-double-perfecto-5x54-box-8/": {
     "price": 109.95,
@@ -2595,7 +2600,7 @@
   "https://www.cigarking.com/la-aurora-preferido-platinum-no-2-tubos-double-perfecto-5x54-4-pack/": {
     "price": 69.95,
     "discount": 49.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-preferido-ruby-no-1-double-perfecto-6x58-10-pack/": {
     "price": 150.0,
@@ -2605,7 +2610,7 @@
   "https://www.cigarking.com/la-aurora-preferido-ruby-no-2-tubos-double-perfecto-5x54-4-pack/": {
     "price": 69.95,
     "discount": 49.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-preferido-ruby-no-2-tubos-double-perfecto-5x54-box-8/": {
     "price": 109.95,
@@ -2620,7 +2625,7 @@
   "https://www.cigarking.com/la-aurora-preferido-sapphire-no-2-tubos-double-perfecto-5x54-4-pack/": {
     "price": 69.95,
     "discount": 49.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-preferido-sapphire-no-2-tubos-double-perfecto-5x54-box-8/": {
     "price": 109.95,
@@ -2640,27 +2645,27 @@
   "https://www.cigarking.com/la-aurora-principes-cherry-corona-5x38-box-55/": {
     "price": 46.99,
     "discount": 76.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-principes-chocolate-corona-5x38-box-55/": {
     "price": 46.99,
     "discount": 76.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-principes-original-corona-5x38-box-55/": {
     "price": 46.99,
     "discount": 76.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-principes-rum-corona-5x38-box-55/": {
     "price": 46.99,
     "discount": 76.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-principes-vanilla-corona-5x38-box-55/": {
     "price": 46.99,
     "discount": 76.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-ruby-maduro-double-perfecto-5x54-10-pack/": {
     "price": 128.95,
@@ -3160,17 +3165,17 @@
   "https://www.cigarking.com/premium-8-racks-aging-room-quattro-nicaragua-vibrato-vs-avo-syncro-nicaragua-special-toro-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 44.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-aj-fernandez-cuban-diplomat-toro-box-press-vs-warped-serie-gran-reserva-1988-robusto-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 33.9,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-aj-fernandez-dias-de-gloria-brazil-robusto-vs-my-father-la-lealtad-robusto-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 44.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-aj-fernandez-dias-de-gloria-brazil-robusto-vs-rocky-patel-emerald-robusto-assorted-sizes-8-pack/": {
     "price": 79.95,
@@ -3180,7 +3185,7 @@
   "https://www.cigarking.com/premium-8-racks-aj-fernandez-new-world-decenio-robusto-vs-la-aurora-preferido-1903-connecticut-robusto-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 38.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-cohiba-black-churchill-vs-joya-de-nicaragua-cuatro-cinco-petit-corona-assorted-sizes-8-pack/": {
     "price": 79.95,
@@ -3205,47 +3210,47 @@
   "https://www.cigarking.com/premium-8-racks-drew-estate-undercrown-shade-gran-toro-vs-montecristo-no-2-torpedo-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 54.8,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-el-septimo-geneva-the-emperor-collection-augustus-connecticut-5x52-8-pack/": {
     "price": 89.95,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-el-septimo-geneva-the-emperor-collection-king-sargon-connecticut-churchill-7x50-8-pack/": {
     "price": 99.95,
     "discount": 59.4,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-el-septimo-geneva-the-emperor-collection-king-sargon-maduro-churchill-7x50-8-pack/": {
     "price": 99.95,
     "discount": 59.4,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-gran-habano-fumas-toro-vs-cigar-king-oro-maduro-2021-by-aladino-corona-assorted-sizes-8-pack/": {
     "price": 39.95,
     "discount": 38.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-la-aurora-preferido-sapphire-no-2-tubos-vs-la-aurora-preferido-diamond-no-2-tubos-assorted-sizes-8-pack/": {
     "price": 129.95,
     "discount": 53.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-montecristo-espada-guard-oscuro-vs-e-p-carrillo-pledge-sojourn-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-montecristo-espada-guard-vs-foundation-the-wise-man-corojo-double-corona-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 51.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-montecristo-espada-guard-vs-foundation-the-wise-man-corojo-toro-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 46.7,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-plasencia-reserva-original-toro-vs-romeo-y-julieta-1875-nicaragua-toro-assorted-sizes-8-pack/": {
     "price": 69.95,
@@ -3255,12 +3260,12 @@
   "https://www.cigarking.com/premium-8-racks-romeo-y-julieta-reserva-real-nicaragua-profundo-toro-vs-joya-de-nicaragua-1970-antano-churchill-assorted-sizes-8-pack/": {
     "price": 69.95,
     "discount": 40.7,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/premium-8-racks-trinidad-espiritu-series-no-1-robusto-vs-curivari-el-gran-rey-belicoso-assorted-sizes-8-pack/": {
     "price": 79.95,
     "discount": 30.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/punch-signature-gigante-6x60-box-18-fam9/": {
     "price": 130.57,
@@ -3775,27 +3780,27 @@
   "https://www.cigarking.com/the-honest-pour-vol-iii-la-aurora-mix-22-assorted-sizes-10-pack/": {
     "price": 49.95,
     "discount": 66.7,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/the-honest-pour-vol-iii-la-aurora-mix-23-assorted-sizes-10-pack/": {
     "price": 49.95,
     "discount": 41.2,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/the-honest-pour-vol-iii-la-aurora-mix-24-assorted-sizes-10-pack/": {
     "price": 39.95,
     "discount": 57.9,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/the-honest-pour-vol-iii-la-aurora-mix-25-assorted-sizes-10-pack/": {
     "price": 49.95,
     "discount": 56.8,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/the-honest-pour-vol-iii-la-aurora-mix-26-assorted-sizes-10-pack/": {
     "price": 49.95,
     "discount": 64.4,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/undercrown-metal-ashtray/": {
     "price": 39.99,
