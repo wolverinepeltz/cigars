@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 6014
+    "last_examined": 6010
   },
   "https://www.smokeinn.com/AVO-XO-Maestoso-5-Pack.html": {
     "price": 42.5,
@@ -320,12 +320,12 @@
   "https://www.smokeinn.com/La-Palina-KB-Part-One-10-Pack-Promo.html": {
     "price": 112.5,
     "discount": 47,
-    "active": true
+    "active": false
   },
   "https://www.smokeinn.com/La-Palina-KB-Part-Two-10-Pack-Promo.html": {
     "price": 135.0,
     "discount": 43,
-    "active": true
+    "active": false
   },
   "https://www.smokeinn.com/La-Sirena-King-Poseidon-Gran-Toro-5-Pack-SKU3433611.html": {
     "price": 32.0,
