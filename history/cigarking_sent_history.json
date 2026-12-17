@@ -1,11 +1,11 @@
 {
   "_meta": {
-    "last_examined": 5056
+    "last_examined": 5646
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/95-rated-worlds-best-sampler-assorted-sizes-16-pack/": {
     "price": 109.95,
@@ -225,7 +225,7 @@
   "https://www.cigarking.com/alec-bradley-filthy-ghooligan-2025-limited-edition-toro-6x50-pack-of-6/": {
     "price": 43.5,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/arturo-fuente-hemingway-short-story-vs-montecristo-platinum-robusto-assorted-sizes-10-pack/": {
     "price": 79.95,
@@ -315,7 +315,7 @@
   "https://www.cigarking.com/camacho-scorpion-sun-grown-super-gordo-7x70-box-10-41-off-free-shipping/": {
     "price": 64.9,
     "discount": 41.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/cao-flathead-v450-sparkplug-4-5x50-5-pack/": {
     "price": 31.6,
@@ -380,7 +380,7 @@
   "https://www.cigarking.com/casa-magna-colorado-lancero-le-7x40-box-7/": {
     "price": 61.74,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/cavalier-geneve-white-series-diplomate-5-5x56-10-pack-33-off-retail-free-shipping-on-your-entire-order/": {
     "price": 66.95,
@@ -395,7 +395,7 @@
   "https://www.cigarking.com/cigar-king-oro-by-aladino-eiroa-connecticut-corona-5x44-bundle-of-20-free-shipping-on-your-entire-order/": {
     "price": 89.95,
     "discount": 52.6,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/cigar-king-oro-by-aladino-eiroa-habano-corona-5x44-bundle-of-20-free-shipping-on-your-entire-order/": {
     "price": 89.95,
@@ -800,7 +800,7 @@
   "https://www.cigarking.com/copy-of-avo-syncro-nicaragua-box-pressed-toro-6x54-10-pack/": {
     "price": 90.88,
     "discount": 36.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-avo-syncro-nicaragua-fogata-toro-6x50-10-pack/": {
     "price": 90.88,
@@ -810,12 +810,12 @@
   "https://www.cigarking.com/copy-of-brick-house-classic-toro-6x52-15-pack-flash-sale-qm6j/": {
     "price": 95.95,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-brick-house-connecticut-robusto-5x54-15-pack-flash-sale/": {
     "price": 89.95,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-cain-f-738-lancero-7x38-box-18/": {
     "price": 96.8,
@@ -860,37 +860,37 @@
   "https://www.cigarking.com/copy-of-casa-magna-oscuro-belicoso-6-5x52-15-pack-qahg/": {
     "price": 99.75,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-casa-magna-oscuro-churchill-gordo-6-6x56-15-pack-zcro/": {
     "price": 97.5,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-casa-magna-oscuro-churchill-gordo-6-6x56-bundle-27-flash-sale/": {
     "price": 149.95,
     "discount": 61.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-casa-magna-oscuro-no-4-corona-5x44-15-pack-lxx4/": {
     "price": 67.5,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-casa-magna-oscuro-no-4-corona-5x44-bundle-30-flash-sale-7rfd/": {
     "price": 116.95,
     "discount": 61.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-casa-magna-oscuro-robusto-5x54-15-pack-rldh/": {
     "price": 86.25,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-casa-magna-oscuro-robusto-5x54-box-27-flash-sale-hiyj/": {
     "price": 132.59,
     "discount": 61.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-cigar-king-celebrating-64-years-robusto-vs-atabey-sabios-assorted-sizes-8-pack/": {
     "price": 109.95,
@@ -1600,7 +1600,7 @@
   "https://www.cigarking.com/copy-of-slam-pack-aj-fernandez-havana-soul-robusto-vs-romeo-y-julieta-reserva-real-nicaragua-toro-assorted-sizes-10-pack/": {
     "price": 79.95,
     "discount": 38.5,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-slam-pack-montecristo-original-no-2-vs-oliva-melanio-robusto-assorted-sizes-10-pack/": {
     "price": 89.95,
@@ -2010,7 +2010,7 @@
   "https://www.cigarking.com/espinosa-knuckle-sandwich-habano-robusto-j-5x52-10-pack-32-off-free-shipping/": {
     "price": 84.95,
     "discount": 32.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/five-star-selection-sampler-assorted-sizes-24-cigars/": {
     "price": 149.95,
@@ -2070,7 +2070,7 @@
   "https://www.cigarking.com/hoyo-de-monterrey-el-torcedor-figurado-7-2x54-20-pack/": {
     "price": 79.8,
     "discount": 70.4,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/hvc-10th-anniversary-2021-limited-edition-toro-6-5x50-box-10/": {
     "price": 79.95,
@@ -2165,7 +2165,7 @@
   "https://www.cigarking.com/la-aurora-107-ecuador-robusto-5x50-10-pack/": {
     "price": 67.5,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-107-ecuador-robusto-5x50-box-20/": {
     "price": 112.5,
@@ -2215,7 +2215,7 @@
   "https://www.cigarking.com/la-aurora-107-nicaragua-toro-5-75x54-10-pack/": {
     "price": 67.5,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-107-nicaragua-toro-5-75x54-box-20-bdow/": {
     "price": 134.38,
@@ -2225,7 +2225,7 @@
   "https://www.cigarking.com/la-aurora-115-aniversario-robusto-5x50-10-pack/": {
     "price": 63.0,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-115-aniversario-toro-5-7x54-10-pack/": {
     "price": 66.0,
@@ -2255,7 +2255,7 @@
   "https://www.cigarking.com/la-aurora-120-aniversario-robusto-5x50-10-pack/": {
     "price": 87.0,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-1903-cameroon-churchill-7x47-box-20/": {
     "price": 109.95,
@@ -2280,7 +2280,7 @@
   "https://www.cigarking.com/la-aurora-1903-cameroon-toro-5-75x54-10-pack/": {
     "price": 48.0,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-1903-cameroon-toro-5-75x54-box-20/": {
     "price": 109.95,
@@ -2305,7 +2305,7 @@
   "https://www.cigarking.com/la-aurora-1962-corojo-robusto-5x50-10-pack/": {
     "price": 45.0,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-1962-corojo-robusto-5x50-box-20/": {
     "price": 109.95,
@@ -2315,7 +2315,7 @@
   "https://www.cigarking.com/la-aurora-1962-corojo-toro-5-75x54-10-pack/": {
     "price": 48.0,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-1962-corojo-toro-5-75x54-box-20/": {
     "price": 109.95,
@@ -2380,7 +2380,7 @@
   "https://www.cigarking.com/la-aurora-1987-connecticut-toro-5-75x54-10-pack/": {
     "price": 48.0,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-1987-connecticut-toro-5-75x54-box-20/": {
     "price": 109.95,
@@ -2420,12 +2420,12 @@
   "https://www.cigarking.com/la-aurora-barrel-aged-by-karl-malone-robusto-5x50-10-pack/": {
     "price": 31.5,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-barrel-aged-by-karl-malone-toro-5-75x54-10-pack/": {
     "price": 37.5,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-barrel-aged-robusto-5x50-5-pack/": {
     "price": 42.0,
@@ -2590,7 +2590,7 @@
   "https://www.cigarking.com/la-aurora-preferido-platinum-no-2-double-perfecto-5x54-10-pack/": {
     "price": 150.0,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-aurora-preferido-platinum-no-2-tubos-double-perfecto-5x54-4-pack/": {
     "price": 69.95,
@@ -3265,22 +3265,22 @@
   "https://www.cigarking.com/punch-signature-gigante-6x60-box-18-fam9/": {
     "price": 130.57,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/punch-signature-pita-6x50-box-18/": {
     "price": 121.93,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/punch-signature-rothschild-4-5x50-box-18/": {
     "price": 107.89,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/punch-signature-torpedo-5-75x52-box-18/": {
     "price": 138.13,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/purofino-white-label-connecticut-toro-6x50-5-pack/": {
     "price": 34.95,
@@ -3311,6 +3311,11 @@
     "price": 79.95,
     "discount": 48.4,
     "active": false
+  },
+  "https://www.cigarking.com/slam-pack-aj-fernandez-havana-soul-robusto-vs-romeo-y-julieta-reserva-real-nicaragua-toro-assorted-sizes-10-pack-flash-sale/": {
+    "price": 79.95,
+    "discount": 38.5,
+    "active": true
   },
   "https://www.cigarking.com/slam-pack-aj-fernandez-new-world-decenio-robusto-vs-aj-fernandez-dias-de-gloria-brazil-figurado-assorted-sizes-10-pack/": {
     "price": 89.95,
@@ -3520,7 +3525,7 @@
   "https://www.cigarking.com/slam-pack-la-aurora-1985-maduro-toro-vs-espinosa-cremas-robusto-assorted-sizes-10-pack/": {
     "price": 69.95,
     "discount": 39.2,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/slam-pack-la-aurora-guillermo-leon-robusto-vs-aging-room-connecticut-vivase-assorted-sizes-10-pack/": {
     "price": 59.95,
