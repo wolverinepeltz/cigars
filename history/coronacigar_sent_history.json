@@ -2,6 +2,11 @@
   "_meta": {
     "last_examined": 170
   },
+  "https://www.coronacigar.com/brands/h-upmann/h-upmann-1844-reserve/h-upmann-1844-reserve-churchill/": {
+    "price": 96.85,
+    "discount": 62.8,
+    "active": true
+  },
   "https://www.coronacigar.com/corona-ranchero-churchill/": {
     "price": 49.95,
     "discount": 44.5,
@@ -62,9 +67,24 @@
     "discount": 37.0,
     "active": true
   },
+  "https://www.coronacigar.com/montecristo-ciudad-de-musica-piramide/": {
+    "price": 149.95,
+    "discount": 56.5,
+    "active": true
+  },
+  "https://www.coronacigar.com/montecristo-ciudad-de-musica-robusto/": {
+    "price": 134.95,
+    "discount": 52.6,
+    "active": true
+  },
   "https://www.coronacigar.com/oliveros-gran-retorno-habano-toro/": {
     "price": 24.95,
     "discount": 35.2,
+    "active": true
+  },
+  "https://www.coronacigar.com/onyx-vintage-nicaragua-toro/": {
+    "price": 130.0,
+    "discount": 35.0,
     "active": true
   },
   "https://www.coronacigar.com/rocky-patel-olde-world-reserve-corojo-2nds-torpedo/": {
@@ -77,9 +97,34 @@
     "discount": 69.6,
     "active": false
   },
+  "https://www.coronacigar.com/romeo-y-julieta-1875-bully/": {
+    "price": 149.95,
+    "discount": 37.5,
+    "active": true
+  },
+  "https://www.coronacigar.com/romeo-y-julieta-1875-cedro-deluxe-2/": {
+    "price": 148.95,
+    "discount": 37.3,
+    "active": true
+  },
+  "https://www.coronacigar.com/romeo-y-julieta-1875-churchill-tubo/": {
+    "price": 75.95,
+    "discount": 37.3,
+    "active": true
+  },
+  "https://www.coronacigar.com/romeo-y-julieta-1875-clemenceas-tubo/": {
+    "price": 73.95,
+    "discount": 37.0,
+    "active": true
+  },
   "https://www.coronacigar.com/romeo-y-julieta-1875-deluxe-2-tubo/": {
     "price": 73.95,
     "discount": 37.0,
+    "active": true
+  },
+  "https://www.coronacigar.com/romeo-y-julieta-1875-magnum/": {
+    "price": 140.95,
+    "discount": 37.5,
     "active": true
   },
   "https://www.coronacigar.com/villiger-kreme-connecticut-churchill/": {
