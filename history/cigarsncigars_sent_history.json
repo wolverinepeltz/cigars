@@ -42,9 +42,29 @@
     "discount": 30.5,
     "active": true
   },
+  "https://cigarsncigars.com/alec-bradley-connecticut-1/": {
+    "price": 109.95,
+    "discount": 30.4,
+    "active": true
+  },
   "https://cigarsncigars.com/alec-bradley-medalist-churchill/": {
     "price": 112.95,
     "discount": 30.7,
+    "active": true
+  },
+  "https://cigarsncigars.com/alec-bradley-tempus-natural-terra-novo/": {
+    "price": 87.95,
+    "discount": 30.7,
+    "active": true
+  },
+  "https://cigarsncigars.com/asylum-13-medulla-52x6/": {
+    "price": 139.95,
+    "discount": 30.4,
+    "active": true
+  },
+  "https://cigarsncigars.com/asylum-13-oblong-maduro-52x6-bundle-cigar/": {
+    "price": 139.95,
+    "discount": 30.4,
     "active": true
   },
   "https://cigarsncigars.com/camacho-robusto-tubo-display-assortment/": {
@@ -70,6 +90,21 @@
   "https://cigarsncigars.com/casa-turrent-serie-1973-maduro-robusto/": {
     "price": 106.95,
     "discount": 30.5,
+    "active": true
+  },
+  "https://cigarsncigars.com/cuban-stock-chubbys-short-maduro/": {
+    "price": 115.95,
+    "discount": 35.2,
+    "active": true
+  },
+  "https://cigarsncigars.com/cuban-stock-chubbys-the-boss-vp/": {
+    "price": 101.95,
+    "discount": 36.3,
+    "active": true
+  },
+  "https://cigarsncigars.com/cuban-stock-chubbys-ultimate-torpegrande/": {
+    "price": 110.95,
+    "discount": 31.5,
     "active": true
   },
   "https://cigarsncigars.com/david-ehrlich-tremont-gordo/": {
@@ -99,6 +134,11 @@
   },
   "https://cigarsncigars.com/drew-estate-tabak-especial-colada-negra-box-of-40/": {
     "price": 149.95,
+    "discount": 30.2,
+    "active": true
+  },
+  "https://cigarsncigars.com/drew-estate-undercrown-sun-grown-flying-pig/": {
+    "price": 110.95,
     "discount": 30.2,
     "active": true
   },
@@ -223,9 +263,9 @@
     "active": true
   },
   "https://cigarsncigars.com/joya-de-nicaragua-joya-silver-toro/": {
-    "price": 129.95,
-    "discount": 34.4,
-    "active": false
+    "price": 105.95,
+    "discount": 30.3,
+    "active": true
   },
   "https://cigarsncigars.com/la-flor-dominicana-la-volcada-petite-5-tins-of-6/": {
     "price": 75.95,
@@ -235,6 +275,11 @@
   "https://cigarsncigars.com/la-hoja-edicion-clasica-1962-no-1-robusto-20-count/": {
     "price": 133.95,
     "discount": 30.6,
+    "active": true
+  },
+  "https://cigarsncigars.com/la-hoja-edicion-clasica-1962-no-1-robusto-bundle/": {
+    "price": 137.95,
+    "discount": 30.7,
     "active": true
   },
   "https://cigarsncigars.com/laranja-reserva-escuro-toro/": {
