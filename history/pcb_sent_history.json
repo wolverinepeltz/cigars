@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 1940
+    "last_examined": 1957
   },
   "https://perfectcigarblend.com/product/acid-by-drew-estate-krush-classic-morado-maduro-tins/": {
     "price": 59.95,
@@ -230,7 +230,7 @@
   "https://perfectcigarblend.com/product/hvc-edicion-especial-2015-maduro-toro/": {
     "price": 35.95,
     "discount": 47,
-    "active": true
+    "active": false
   },
   "https://perfectcigarblend.com/product/java-latte-petit-corona/": {
     "price": 30.95,
@@ -380,7 +380,7 @@
   "https://perfectcigarblend.com/product/padron-1926-series-no-48-maduro/": {
     "price": 134.8,
     "discount": 99,
-    "active": true
+    "active": false
   },
   "https://perfectcigarblend.com/product/partagas-cortado-robusto/": {
     "price": 33.95,
@@ -545,6 +545,11 @@
   "https://perfectcigarblend.com/product/sunday-gravy-9-cigar-selection/": {
     "price": 49.95,
     "discount": 57,
+    "active": true
+  },
+  "https://perfectcigarblend.com/product/tatuaje-anarchy-nft-edition-no-2-the-eye-6-25-x-49/": {
+    "price": 59.95,
+    "discount": 40,
     "active": true
   },
   "https://perfectcigarblend.com/product/united-firecracker-black-bomb/": {
