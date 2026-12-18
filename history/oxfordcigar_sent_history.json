@@ -1,1 +1,55 @@
-{}
+{
+  "_meta": {
+    "last_examined": 6956
+  },
+  "https://oxfordcigarcompany.com/baccarat/?attribute_sizes=5+Pack+-+Luchadores+6+x+43": {
+    "price": 15.25,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://oxfordcigarcompany.com/igm-537/?attribute_selection=Single+-+Sublime+6+x+54": {
+    "price": 8.9,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://oxfordcigarcompany.com/luciano-mas-igneus/?attribute_selection=5+Pack+-+Toro+6+x+52": {
+    "price": 37.5,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://oxfordcigarcompany.com/luciano-mas-igneus/?attribute_selection=Single+-+Toro+6+x+52": {
+    "price": 7.5,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://oxfordcigarcompany.com/montosa-natural/?attribute_selection=Single+-+Churchill+6+3%2F4+x+50": {
+    "price": 4.0,
+    "discount": 33.3,
+    "active": true
+  },
+  "https://oxfordcigarcompany.com/peter-james-emergence-cigar/?attribute_selection=Single+-+R+52+5+x+52": {
+    "price": 31.2,
+    "discount": 48.0,
+    "active": true
+  },
+  "https://oxfordcigarcompany.com/peter-james-emergence-cigar/?attribute_selection=Single+-+Sublime+6+x+54": {
+    "price": 34.32,
+    "discount": 48.0,
+    "active": true
+  },
+  "https://oxfordcigarcompany.com/terra-nova-dark-fired-kentucky/?attribute_selection=5+Pack+-+Belicoso+6+1%2F4+x+50": {
+    "price": 18.75,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://oxfordcigarcompany.com/zino-platinum-crown-series/?attribute_selection=Single+-+Barrel+Tubo+6+x+60": {
+    "price": 25.35,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://oxfordcigarcompany.com/zino-platinum-crown-series/?attribute_selection=Single+-+Double+Grande+7+1%2F2+x+50": {
+    "price": 28.25,
+    "discount": 49.9,
+    "active": true
+  }
+}
