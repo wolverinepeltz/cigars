@@ -17,6 +17,18 @@
     "started": "11:06",
     "tries": 1
   },
+  "cigarsdaily": {
+    "date": "2026-12-17",
+    "failed": false,
+    "started": "18:13",
+    "tries": 1
+  },
+  "cigarsncigars": {
+    "date": "2026-12-17",
+    "failed": false,
+    "started": "18:13",
+    "tries": 1
+  },
   "gtcigars": {
     "date": "2026-12-17",
     "failed": false,
@@ -27,6 +39,12 @@
     "date": "2026-12-17",
     "failed": false,
     "started": "11:06",
+    "tries": 1
+  },
+  "pcb": {
+    "date": "2026-12-17",
+    "failed": false,
+    "started": "18:13",
     "tries": 1
   },
   "smokeinn": {
