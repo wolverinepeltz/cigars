@@ -30,9 +30,9 @@
     "tries": 1
   },
   "coronacigar": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "failed": false,
-    "started": "23:32",
+    "started": "22:45",
     "tries": 1
   },
   "gtcigars": {
@@ -48,9 +48,9 @@
     "tries": 1
   },
   "oxfordcigar": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "failed": false,
-    "started": "23:32",
+    "started": "22:45",
     "tries": 1
   },
   "pcb": {
