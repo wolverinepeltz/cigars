@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 5712
+    "last_examined": 5680
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -240,7 +240,7 @@
   "https://www.cigarking.com/asylum-13-split-personality-gordo-6x60-5-pack-flash-sale/": {
     "price": 37.49,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/atabey-cigars-secret-motherload-flight-assorted-sizes-quantity-undisclosed/": {
     "price": 129.95,
@@ -420,14 +420,19 @@
   "https://www.cigarking.com/cle-25th-anniversary-11-18-toro-6x54-5-pack/": {
     "price": 52.9,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/cle-25th-anniversary-gordo-6x60-5-pack-6war/": {
     "price": 52.9,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/cle-25th-anniversary-robusto-5x50-5-pack-6tom/": {
+    "price": 47.4,
+    "discount": 50.0,
+    "active": false
+  },
+  "https://www.cigarking.com/cle-25th-anniversary-robusto-5x50-5-pack-zfse/": {
     "price": 47.4,
     "discount": 50.0,
     "active": true
@@ -435,7 +440,7 @@
   "https://www.cigarking.com/cle-25th-anniversary-toro-6x54-5-pack-vory/": {
     "price": 50.4,
     "discount": 50.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-aganorsa-leaf-supreme-leaf-royal-perfecto-vs-aj-fernandez-cuban-diplomat-toro-box-press-assorted-sizes-8-pack/": {
     "price": 69.95,
