@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 858
+    "last_examined": 868
   },
   "https://cigarsncigars.com/2012-original-guayacan-robusto-by-noel-rojas/": {
     "price": 82.95,
@@ -70,7 +70,7 @@
   "https://cigarsncigars.com/camacho-robusto-tubo-display-assortment/": {
     "price": 75.95,
     "discount": 30.9,
-    "active": true
+    "active": false
   },
   "https://cigarsncigars.com/casa-turrent-serie-1942-maduro-gran-robusto/": {
     "price": 118.95,
@@ -275,7 +275,7 @@
   "https://cigarsncigars.com/la-hoja-edicion-clasica-1962-no-1-robusto-20-count/": {
     "price": 133.95,
     "discount": 30.6,
-    "active": true
+    "active": false
   },
   "https://cigarsncigars.com/la-hoja-edicion-clasica-1962-no-1-robusto-bundle/": {
     "price": 137.95,
