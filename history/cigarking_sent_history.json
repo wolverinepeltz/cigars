@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 5680
+    "last_examined": 5754
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -2880,17 +2880,17 @@
   "https://www.cigarking.com/montecristo-espada-guard-toro-6x50-10-pack/": {
     "price": 69.0,
     "discount": 70.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/montecristo-espada-oscuro-guard-toro-6x50-10-pack/": {
     "price": 65.97,
     "discount": 70.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/montecristo-espada-oscuro-magnum-especial-6x60-10-pack/": {
     "price": 70.47,
     "discount": 70.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/montecristo-platinum-sampler-assorted-sizes-15-pack/": {
     "price": 134.39,
