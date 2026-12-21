@@ -30,9 +30,9 @@
     "tries": 1
   },
   "coronacigar": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "failed": false,
-    "started": "18:55",
+    "started": "19:49",
     "tries": 1
   },
   "gtcigars": {
@@ -48,15 +48,15 @@
     "tries": 1
   },
   "oxfordcigar": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "failed": false,
-    "started": "18:55",
+    "started": "19:49",
     "tries": 1
   },
   "pcb": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "failed": false,
-    "started": "18:55",
+    "started": "19:49",
     "tries": 1
   },
   "smokeinn": {
