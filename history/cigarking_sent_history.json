@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 5754
+    "last_examined": 5690
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -1085,7 +1085,7 @@
   "https://www.cigarking.com/copy-of-illusione-garagiste-short-robusto-4-2x50-5-pack/": {
     "price": 49.0,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-jaime-garcia-reserva-especial-connecticut-churchill-7x50-10-pack/": {
     "price": 89.36,
@@ -2125,27 +2125,27 @@
   "https://www.cigarking.com/illusione-gigantes-6-5x56-5-pack/": {
     "price": 24.91,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/illusione-gigantes-connecticut-6-5x56-5-pack/": {
     "price": 24.91,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/illusione-rothchildes-connecticut-4-5x50-5-pack/": {
     "price": 19.25,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/illusione-ultra-no-3-4-25x50-5-pack/": {
     "price": 33.6,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/illusione-ultra-no-3-4-25x50-box-20/": {
     "price": 134.4,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/island-jim-big-johnny-8x66-box-16-free-shipping-on-your-entire-order/": {
     "price": 123.2,
