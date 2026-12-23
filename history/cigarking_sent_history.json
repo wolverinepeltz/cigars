@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 5690
+    "last_examined": 5714
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -3057,9 +3057,19 @@
     "discount": 50.0,
     "active": false
   },
+  "https://www.cigarking.com/oliva-serie-v-melanio-edicion-ano-2024-extra-aged-5-5x60-5-pack/": {
+    "price": 69.95,
+    "discount": 50.0,
+    "active": true
+  },
   "https://www.cigarking.com/oliva-serie-v-melanio-edicion-ano-2024-extra-aged-5-5x60-box-10-flash-sale/": {
     "price": 139.95,
     "discount": 50.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-v-melanio-edicion-ano-2025-5x54-5-pack/": {
+    "price": 49.95,
+    "discount": 58.4,
     "active": true
   },
   "https://www.cigarking.com/oliva-serie-v-melanio-edicion-ano-2025-5x54-box-10-flash-sale/": {
