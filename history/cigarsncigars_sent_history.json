@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 867
+    "last_examined": 869
   },
   "https://cigarsncigars.com/2012-original-guayacan-robusto-by-noel-rojas/": {
     "price": 82.95,
@@ -132,6 +132,11 @@
     "discount": 30.6,
     "active": false
   },
+  "https://cigarsncigars.com/drew-estate-ambrosia-spice-torpedo/": {
+    "price": 149.95,
+    "discount": 30.6,
+    "active": true
+  },
   "https://cigarsncigars.com/drew-estate-tabak-especial-colada-negra-box-of-40/": {
     "price": 149.95,
     "discount": 30.2,
@@ -140,7 +145,7 @@
   "https://cigarsncigars.com/drew-estate-undercrown-sun-grown-flying-pig/": {
     "price": 110.95,
     "discount": 30.2,
-    "active": true
+    "active": false
   },
   "https://cigarsncigars.com/el-cedro-purple-dye-sa-cigar/": {
     "price": 110.95,
