@@ -1,11 +1,11 @@
 {
   "_meta": {
-    "last_examined": 4311
+    "last_examined": 4307
   },
   "https://cigarsdaily.com/product/bolivar-corfradia-oscuro-770s-7x70/?attribute_variant=Box+of+20": {
     "price": 128.39,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/cigars-daily-low-prices-6-cigar-variety-sampler/": {
     "price": 39.95,
@@ -15,96 +15,96 @@
   "https://cigarsdaily.com/product/dama-valada-robusto-5x50/?attribute_variant=Box+of+20": {
     "price": 128.52,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/deadwood-dominicana-buenas-noches-toro-6x50/?attribute_variant=Box+of+10": {
     "price": 79.69,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/diesel-uncaged-robusto-5-5x52/?attribute_variant=Box+of+20": {
     "price": 79.25,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/diesel-uncaged-toro-6x52/?attribute_variant=Box+of+20": {
     "price": 86.81,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/drew-estate-deadwood-dominicana-buenas-noches-robusto-5x54/?attribute_variant=Box+of+10": {
     "price": 74.89,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/drew-estate-deadwood-sweet-jane/?attribute_variant=Box+of+24": {
     "price": 144.2,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/el-rey-del-mundo-king-of-the-world-vsop-6x52/?attribute_variant=Box+of+16": {
     "price": 123.12,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/k-by-karen-berger-cameroon-robusto-5x52/?attribute_variant=Box+of+10": {
     "price": 79.37,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/k-by-karen-berger-cameroon-salomon-7x52/?attribute_variant=Box+of+10": {
     "price": 90.71,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/k-by-karen-berger-cameroon-toro-6x52/?attribute_variant=Box+of+10": {
     "price": 83.16,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/k-by-karen-berger-connecticut-robusto-5x52/?attribute_variant=Box+of+10": {
     "price": 69.29,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/k-by-karen-berger-connecticut-toro-6x52/?attribute_variant=Box+of+10": {
     "price": 75.59,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/k-by-karen-berger-habano-robusto-5x52/?attribute_variant=Box+of+10": {
     "price": 69.29,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/k-by-karen-berger-habano-toro-6x52/?attribute_variant=Box+of+10": {
     "price": 75.59,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/k-by-karen-berger-maduro-robusto-5x52/?attribute_variant=Box+of+10": {
     "price": 69.29,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/k-by-karen-berger-maduro-toro-6x52/?attribute_variant=Box+of+10": {
     "price": 75.59,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/nica-rustica-connecticut-shade-toro-6x50/?attribute_variant=Box+of+25": {
     "price": 120.4,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/punch-signature-pita/?attribute_variant=Box+of+18": {
     "price": 128.02,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://cigarsdaily.com/product/taino-heritage-manicato-6-25x54/?attribute_variant=Box+of+20": {
     "price": 111.58,
     "discount": 30.0,
-    "active": true
+    "active": false
   }
 }
