@@ -1,11 +1,21 @@
 {
   "_meta": {
-    "last_examined": 4307
+    "last_examined": 4309
+  },
+  "https://cigarsdaily.com/product/aging-room-6-cigar-symphony-sampler/": {
+    "price": 74.87,
+    "discount": 30.8,
+    "active": true
   },
   "https://cigarsdaily.com/product/bolivar-corfradia-oscuro-770s-7x70/?attribute_variant=Box+of+20": {
     "price": 128.39,
     "discount": 30.0,
     "active": false
+  },
+  "https://cigarsdaily.com/product/cigars-daily-2026-year-end-20-cigar-super-sampler/": {
+    "price": 124.99,
+    "discount": 32.8,
+    "active": true
   },
   "https://cigarsdaily.com/product/cigars-daily-low-prices-6-cigar-variety-sampler/": {
     "price": 39.95,
