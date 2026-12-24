@@ -1,14 +1,14 @@
 {
   "cigarking": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "failed": false,
-    "started": "16:47",
+    "started": "16:38",
     "tries": 1
   },
   "cigaroutlet": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "failed": false,
-    "started": "16:47",
+    "started": "16:38",
     "tries": 1
   },
   "cigarplace": {
@@ -60,9 +60,9 @@
     "tries": 1
   },
   "smokeinn": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "failed": false,
-    "started": "16:47",
+    "started": "16:38",
     "tries": 1
   }
 }
