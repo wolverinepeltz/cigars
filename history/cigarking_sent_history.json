@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 6062
+    "last_examined": 6244
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -2675,6 +2675,36 @@
   "https://www.cigarking.com/la-aurora-ruby-maduro-double-perfecto-5x54-10-pack/": {
     "price": 128.95,
     "discount": 57.0,
+    "active": true
+  },
+  "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-48-7x48-6-pack/": {
+    "price": 45.31,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-48-7x48-box-18/": {
+    "price": 135.95,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-52-6-5x52-6-pack/": {
+    "price": 46.99,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-52-6-5x52-box-18/": {
+    "price": 140.99,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-60-6x60-6-pack/": {
+    "price": 48.25,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-60-6x60-box-18/": {
+    "price": 144.77,
+    "discount": 30.0,
     "active": true
   },
   "https://www.cigarking.com/la-gloria-cubana-versus-la-aroma-de-cuba-assorted-sizes-20-pack/": {
