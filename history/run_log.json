@@ -18,15 +18,15 @@
     "tries": 1
   },
   "cigarsdaily": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "failed": false,
-    "started": "20:10",
+    "started": "17:39",
     "tries": 1
   },
   "cigarsncigars": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "failed": false,
-    "started": "20:10",
+    "started": "17:39",
     "tries": 1
   },
   "coronacigar": {
@@ -54,9 +54,9 @@
     "tries": 1
   },
   "pcb": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "failed": false,
-    "started": "20:10",
+    "started": "17:39",
     "tries": 1
   },
   "smokeinn": {
