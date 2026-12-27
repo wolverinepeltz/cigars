@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 6244
+    "last_examined": 6362
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -1080,7 +1080,7 @@
   "https://www.cigarking.com/copy-of-gran-habano-20th-anniversary-edicion-limitada-el-sue-o-robusto-5x52-5-pack/": {
     "price": 52.26,
     "discount": 33.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-illusione-garagiste-short-robusto-4-2x50-5-pack/": {
     "price": 49.0,
@@ -2030,12 +2030,12 @@
   "https://www.cigarking.com/gran-habano-20th-anniversary-edicion-limitada-el-desafio-gran-robusto-6x54-5-pack/": {
     "price": 55.61,
     "discount": 33.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/gran-habano-20th-anniversary-edicion-limitada-el-triunfo-imperial-gordo-6x60-5-pack/": {
     "price": 58.96,
     "discount": 33.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/gurkha-beauty-toro-6x50-15-pack-free-shipping/": {
     "price": 89.95,
@@ -2680,32 +2680,32 @@
   "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-48-7x48-6-pack/": {
     "price": 45.31,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-48-7x48-box-18/": {
     "price": 135.95,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-52-6-5x52-6-pack/": {
     "price": 46.99,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-52-6-5x52-box-18/": {
     "price": 140.99,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-60-6x60-6-pack/": {
     "price": 48.25,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-gloria-cubana-serie-r-black-no-60-6x60-box-18/": {
     "price": 144.77,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/la-gloria-cubana-versus-la-aroma-de-cuba-assorted-sizes-20-pack/": {
     "price": 89.95,
