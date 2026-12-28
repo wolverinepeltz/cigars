@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 870
+    "last_examined": 871
   },
   "https://cigarsncigars.com/2012-original-guayacan-robusto-by-noel-rojas/": {
     "price": 82.95,
@@ -270,6 +270,11 @@
   "https://cigarsncigars.com/joya-de-nicaragua-joya-silver-toro/": {
     "price": 105.95,
     "discount": 30.3,
+    "active": true
+  },
+  "https://cigarsncigars.com/kristoff-sumatra-robusto/": {
+    "price": 110.95,
+    "discount": 30.2,
     "active": true
   },
   "https://cigarsncigars.com/la-flor-dominicana-la-volcada-petite-5-tins-of-6/": {
