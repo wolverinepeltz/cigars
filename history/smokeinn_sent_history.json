@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 6003
+    "last_examined": 6005
   },
   "https://www.smokeinn.com/AVO-XO-Maestoso-5-Pack.html": {
     "price": 42.5,
@@ -564,6 +564,11 @@
   },
   "https://www.smokeinn.com/Sancho-Panza-Extra-Chido-Toro.html": {
     "price": 94.95,
+    "discount": 50,
+    "active": true
+  },
+  "https://www.smokeinn.com/Sancho-Panza-Original-Robusto-5-Pack-SKU3541812.html": {
+    "price": 18.5,
     "discount": 50,
     "active": true
   },
