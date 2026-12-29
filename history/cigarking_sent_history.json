@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 6362
+    "last_examined": 6708
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -1015,7 +1015,7 @@
   "https://www.cigarking.com/copy-of-fonseca-mx-by-my-father-cedros-toro-6-2x52-10-pack/": {
     "price": 111.69,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-gilberto-oliva-reserva-blanc-churchill-7x50-10-pack-1/": {
     "price": 57.6,
@@ -1160,27 +1160,27 @@
   "https://www.cigarking.com/copy-of-my-father-flor-de-las-antillas-belicoso-5-5x52-10-pack-1/": {
     "price": 83.1,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-my-father-flor-de-las-antillas-robusto-5x50-10-pack-1/": {
     "price": 77.74,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-my-father-flor-de-las-antillas-toro-6x52-10-pack-1/": {
     "price": 80.42,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-my-father-flor-de-las-antillas-toro-grande-6x60-10-pack-1/": {
     "price": 100.08,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-my-father-le-bijou-1922-toro-6x52-10-pack-6cdg/": {
     "price": 109.91,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-my-father-the-judge-grand-robusto-vs-aj-fernandez-cuban-diplomat-robusto-box-press-5x52-8-pack/": {
     "price": 69.95,
@@ -1900,7 +1900,7 @@
   "https://www.cigarking.com/don-pepin-vintage-edition-petit-robusto-4-5x50-10-pack/": {
     "price": 94.3,
     "discount": 37.1,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/e-p-carrillo-encore-majestic-robusto-5-6x52-5-pack/": {
     "price": 43.5,
@@ -2930,22 +2930,22 @@
   "https://www.cigarking.com/my-father-flor-de-las-antillas-maduro-robusto-4-5x50-10-pack/": {
     "price": 77.74,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/my-father-flor-de-las-antillas-maduro-toro-6x52-10-pack/": {
     "price": 87.57,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/my-father-flor-de-las-antillas-maduro-toro-gordo-6-5x56-10-pack/": {
     "price": 103.65,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/my-father-flor-de-las-antillas-maduro-torpedo-6-1x52-10-pack/": {
     "price": 92.04,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/my-father-the-judge-grand-robusto-vs-aj-fernandez-spanish-heirloom-toro-assorted-sizes-8-pack/": {
     "price": 69.95,
@@ -3725,7 +3725,7 @@
   "https://www.cigarking.com/slam-pack-montecristo-espada-guard-toro-vs-montecristo-espada-oscuro-guard-toro-assorted-sizes-10-pack/": {
     "price": 79.95,
     "discount": 65.7,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/slam-pack-montecristo-espada-guard-toro-vs-montecristo-platinum-toro-assorted-sizes-10-pack/": {
     "price": 79.95,
