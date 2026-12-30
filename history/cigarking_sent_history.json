@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 6708
+    "last_examined": 6548
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -1090,7 +1090,7 @@
   "https://www.cigarking.com/copy-of-jaime-garcia-reserva-especial-connecticut-churchill-7x50-10-pack/": {
     "price": 89.36,
     "discount": 30.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-la-aurora-preferidos-ruby-maduro-double-perfecto-5x54-10-pack-1/": {
     "price": 128.95,
@@ -1205,22 +1205,22 @@
   "https://www.cigarking.com/copy-of-my-father-vegas-cubanas-corona-5-5x44-10-pack-17lv/": {
     "price": 56.16,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-my-father-vegas-cubanas-generosos-6x50-10-pack-0ddc/": {
     "price": 64.08,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-my-father-vegas-cubanas-imperiales-6-1x52-10-pack-75en/": {
     "price": 68.93,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-my-father-vegas-cubanas-magnates-7-5x49-10-pack-fjfa/": {
     "price": 77.42,
     "discount": 40.0,
-    "active": true
+    "active": false
   },
   "https://www.cigarking.com/copy-of-nub-cameroon-358-by-oliva-3-7x58-box-24-g2em/": {
     "price": 112.53,
