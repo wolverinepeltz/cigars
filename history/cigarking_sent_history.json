@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 6548
+    "last_examined": 6814
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -2960,15 +2960,45 @@
   "https://www.cigarking.com/oliva-big-70-inflation-buster-assorted-sizes-25-cigars/": {
     "price": 107.95,
     "discount": 70.6,
-    "active": false
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-connecticut-reserve-churchill-7x50-10-pack/": {
+    "price": 81.79,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-connecticut-reserve-churchill-7x50-5-pack/": {
+    "price": 40.9,
+    "discount": 30.0,
+    "active": true
   },
   "https://www.cigarking.com/oliva-connecticut-reserve-double-toro-6x60-box-10/": {
     "price": 87.75,
     "discount": 50.0,
     "active": true
   },
+  "https://www.cigarking.com/oliva-connecticut-reserve-lonsdale-6-5x44-10-pack/": {
+    "price": 57.41,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-connecticut-reserve-lonsdale-6-5x44-5-pack/": {
+    "price": 28.7,
+    "discount": 30.0,
+    "active": true
+  },
   "https://www.cigarking.com/oliva-connecticut-reserve-lonsdale-6-5x44-box-20/": {
     "price": 114.83,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-connecticut-reserve-petite-corona-4x38-10-pack/": {
+    "price": 58.1,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-connecticut-reserve-petite-corona-4x38-5-pack/": {
+    "price": 22.28,
     "discount": 30.0,
     "active": true
   },
@@ -2977,8 +3007,28 @@
     "discount": 50.0,
     "active": true
   },
+  "https://www.cigarking.com/oliva-connecticut-reserve-robusto-5x50-10-pack/": {
+    "price": 58.98,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-connecticut-reserve-robusto-5x50-5-pack/": {
+    "price": 29.49,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-connecticut-reserve-toro-6x50-10-pack/": {
+    "price": 70.78,
+    "discount": 30.0,
+    "active": true
+  },
   "https://www.cigarking.com/oliva-connecticut-reserve-toro-6x50-box-20/": {
     "price": 141.57,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-connecticut-reserve-torpedo-6-5x52-5-pack/": {
+    "price": 40.89,
     "discount": 30.0,
     "active": true
   },
@@ -2986,6 +3036,31 @@
     "price": 114.99,
     "discount": null,
     "active": false
+  },
+  "https://www.cigarking.com/oliva-maduro-serie-o-robusto-5x50-box-20/": {
+    "price": 111.9,
+    "discount": 40.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-master-blend-iii-churchill-7x50-bundle-20/": {
+    "price": 129.95,
+    "discount": 70.2,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-master-blend-iii-robusto-5x50-bundle-20/": {
+    "price": 120.95,
+    "discount": 70.1,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-master-blend-iii-sampler-assorted-sizes-bundle-20/": {
+    "price": 125.95,
+    "discount": 70.5,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-master-blend-iii-torpedo-6x52-bundle-20/": {
+    "price": 129.95,
+    "discount": 70.2,
+    "active": true
   },
   "https://www.cigarking.com/oliva-nub-vs-alec-bradley-prensado-sampler-assorted-sizes-15-cigars/": {
     "price": 89.95,
@@ -2997,8 +3072,23 @@
     "discount": null,
     "active": false
   },
+  "https://www.cigarking.com/oliva-serie-g-cameroon-belicoso-5x52-box-25/": {
+    "price": 130.93,
+    "discount": 50.0,
+    "active": true
+  },
   "https://www.cigarking.com/oliva-serie-g-cameroon-churchill-7x50-box-25/": {
     "price": 133.67,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-g-cameroon-figurado-6-5x60-box-25/": {
+    "price": 149.82,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-g-cameroon-robusto-4-5x50-box-25/": {
+    "price": 128.22,
     "discount": 50.0,
     "active": true
   },
@@ -3008,9 +3098,29 @@
     "active": false
   },
   "https://www.cigarking.com/oliva-serie-g-cameroon-toro-6x50-box-25/": {
-    "price": 101.97,
-    "discount": null,
-    "active": false
+    "price": 133.67,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-g-cameroon-toro-tubo-6x50-box-10/": {
+    "price": 59.39,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-g-cameroon-torpedo-6-5x52-box-25/": {
+    "price": 133.67,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-g-maduro-belicoso-5x52-5-pack/": {
+    "price": 26.88,
+    "discount": 30.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-g-maduro-belicoso-5x52-box-24/": {
+    "price": 128.98,
+    "discount": 30.0,
+    "active": true
   },
   "https://www.cigarking.com/oliva-serie-g-maduro-churchill-7x50-box-24-7sdk/": {
     "price": 132.17,
@@ -3047,6 +3157,11 @@
     "discount": 51.4,
     "active": true
   },
+  "https://www.cigarking.com/oliva-serie-o-habano-torpedo-6-5x52-box-20/": {
+    "price": 104.91,
+    "discount": 50.0,
+    "active": true
+  },
   "https://www.cigarking.com/oliva-serie-o-maduro-churchill-7x50-box-20-35-off-retail-free-shipping-on-your-entire-order/": {
     "price": 117.0,
     "discount": 41.5,
@@ -3072,20 +3187,35 @@
     "discount": 50.0,
     "active": true
   },
+  "https://www.cigarking.com/oliva-serie-v-melanio-4-petite-corona-4-5x46-5-pack/": {
+    "price": 39.63,
+    "discount": 50.0,
+    "active": true
+  },
   "https://www.cigarking.com/oliva-serie-v-melanio-4-petite-corona-4-5x46-box-10/": {
     "price": 79.26,
     "discount": 50.0,
-    "active": false
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-v-melanio-churchill-7x50-5-pack/": {
+    "price": 59.38,
+    "discount": 50.0,
+    "active": true
   },
   "https://www.cigarking.com/oliva-serie-v-melanio-churchill-7x50-box-10/": {
     "price": 118.75,
     "discount": 50.0,
-    "active": false
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-v-melanio-double-toro-6x60-5-pack/": {
+    "price": 63.53,
+    "discount": 50.0,
+    "active": true
   },
   "https://www.cigarking.com/oliva-serie-v-melanio-double-toro-6x60-box-10/": {
     "price": 127.05,
     "discount": 50.0,
-    "active": false
+    "active": true
   },
   "https://www.cigarking.com/oliva-serie-v-melanio-edicion-ano-2024-extra-aged-5-5x60-5-pack/": {
     "price": 69.95,
@@ -3107,13 +3237,33 @@
     "discount": 58.4,
     "active": true
   },
+  "https://www.cigarking.com/oliva-serie-v-melanio-edicion-ano-2026-perfecto-5-4x54-5-pack/": {
+    "price": 50.4,
+    "discount": 58.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-v-melanio-edicion-ano-2026-perfecto-5-4x54-box-10/": {
+    "price": 99.95,
+    "discount": 58.4,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-v-melanio-figurado-6-5x54-5-pack/": {
+    "price": 63.53,
+    "discount": 50.0,
+    "active": true
+  },
   "https://www.cigarking.com/oliva-serie-v-melanio-figurado-6-5x54-box-10/": {
     "price": 127.05,
     "discount": 50.0,
-    "active": false
+    "active": true
   },
   "https://www.cigarking.com/oliva-serie-v-melanio-maduro-4-petite-corona-4-5x46-box-10/": {
     "price": 79.26,
+    "discount": 50.0,
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-v-melanio-maduro-churchill-7x50-5-pack/": {
+    "price": 59.38,
     "discount": 50.0,
     "active": true
   },
@@ -3152,6 +3302,11 @@
     "discount": 50.0,
     "active": true
   },
+  "https://www.cigarking.com/oliva-serie-v-melanio-maduro-toro-6x52-5-pack/": {
+    "price": 56.57,
+    "discount": 50.0,
+    "active": true
+  },
   "https://www.cigarking.com/oliva-serie-v-melanio-maduro-toro-6x52-box-10/": {
     "price": 113.14,
     "discount": 50.0,
@@ -3172,20 +3327,35 @@
     "discount": null,
     "active": false
   },
+  "https://www.cigarking.com/oliva-serie-v-melanio-robusto-5x52-5-pack/": {
+    "price": 46.59,
+    "discount": 50.0,
+    "active": true
+  },
   "https://www.cigarking.com/oliva-serie-v-melanio-robusto-5x52-box-10/": {
     "price": 93.17,
     "discount": 50.0,
-    "active": false
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-v-melanio-toro-6x52-5-pack/": {
+    "price": 56.57,
+    "discount": 50.0,
+    "active": true
   },
   "https://www.cigarking.com/oliva-serie-v-melanio-toro-6x52-box-10/": {
     "price": 113.14,
     "discount": 50.0,
-    "active": false
+    "active": true
+  },
+  "https://www.cigarking.com/oliva-serie-v-melanio-torpedo-6-5x52-5-pack/": {
+    "price": 59.29,
+    "discount": 50.0,
+    "active": true
   },
   "https://www.cigarking.com/oliva-serie-v-melanio-torpedo-6-5x52-box-10/": {
     "price": 118.58,
     "discount": 50.0,
-    "active": false
+    "active": true
   },
   "https://www.cigarking.com/oliva-serie-v-no-4-5x43-box-24-flash-sale/": {
     "price": 141.57,
@@ -3195,7 +3365,7 @@
   "https://www.cigarking.com/oliva-serie-v-paradise-sampler-assorted-sizes-20-cigars/": {
     "price": 119.95,
     "discount": 61.9,
-    "active": false
+    "active": true
   },
   "https://www.cigarking.com/olympic-rings-le-grande-especial-sampler-assorted-sizes-5-cigars/": {
     "price": 79.95,
