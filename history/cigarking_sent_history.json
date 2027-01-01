@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 6814
+    "last_examined": 6882
   },
   "https://www.cigarking.com/601-la-bomba-by-espinosa-sake-bomb-4-5x42-10-pack-special-30-off-retail-free-shipping-on-your-entire-order/": {
     "price": 62.26,
@@ -2066,6 +2066,16 @@
     "price": 89.95,
     "discount": 73.9,
     "active": false
+  },
+  "https://www.cigarking.com/h-upmann-by-aj-fernandez-heritage-finca-providencia-toro-grande-6x55-5-pack/": {
+    "price": 62.0,
+    "discount": 38.0,
+    "active": true
+  },
+  "https://www.cigarking.com/h-upmann-classic-corona-5x44-box-25/": {
+    "price": 145.25,
+    "discount": 37.5,
+    "active": true
   },
   "https://www.cigarking.com/havana-heritage-sampler-assorted-sizes-20-pack/": {
     "price": 129.95,
