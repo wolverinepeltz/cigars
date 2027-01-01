@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_examined": 5963
+    "last_examined": 6004
   },
   "https://www.smokeinn.com/AVO-XO-Maestoso-5-Pack.html": {
     "price": 42.5,
@@ -15,7 +15,7 @@
   "https://www.smokeinn.com/Affinity-Churchill-5-Pack.html": {
     "price": 20.5,
     "discount": 50,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/All-Saints-Dedicacion-Berkey-SKU3359622224.html": {
     "price": 25.0,
@@ -25,7 +25,7 @@
   "https://www.smokeinn.com/All-Saints-Dedicacion-Habano-Robusto-5-Pack-SKU3379411.html": {
     "price": 28.0,
     "discount": 49,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Arturo-Fuente-Chateau-Sungrown.html": {
     "price": 142.5,
@@ -150,7 +150,7 @@
   "https://www.smokeinn.com/Chazz-Palminteri-s-A-Bronx-Tale-Toro-5-Pack-Clearance.html": {
     "price": 49.95,
     "discount": 58,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Crowned-Heads-Broadway-Robusto-Extra-10-Pack-Promo.html": {
     "price": 119.5,
@@ -160,12 +160,12 @@
   "https://www.smokeinn.com/Crowned-Heads-La-Vereda-No.-54-5-Pack-SKU3689722281.html": {
     "price": 46.5,
     "discount": 50,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Cubico-Toro-5-Pack.html": {
     "price": 22.0,
     "discount": 50,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Dona-Lydia-by-Excelsior-Churchill-5-Pack.html": {
     "price": 19.0,
@@ -175,7 +175,7 @@
   "https://www.smokeinn.com/Dona-Lydia-by-Excelsior-Toro-5-Pack-Clearance.html": {
     "price": 18.5,
     "discount": 50,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Drew-Estate-Factory-Smokes-Maduro-Churchill.html": {
     "price": 62.95,
@@ -235,17 +235,17 @@
   "https://www.smokeinn.com/Epic-Corojo-Toro-SKU384821.html": {
     "price": 26.0,
     "discount": 50,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Epic-Corojo-Toro-Tubes-10-Pack-Clearance.html": {
     "price": 82.95,
     "discount": 40,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Epic-Habano-Toro-Tubes-10-Pack-Clearance.html": {
     "price": 82.95,
     "discount": 40,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Epic-Maduro-Toro-Tubes-10-Pack-Clearance.html": {
     "price": 82.8,
@@ -255,7 +255,7 @@
   "https://www.smokeinn.com/Fiat-Lux-Geniuses-5-Pack-SKU335522211.html": {
     "price": 27.5,
     "discount": 50,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Four-Kicks-Capa-Especial-Corona-Gorda-5-Pack-SKU334681111.html": {
     "price": 24.5,
@@ -280,12 +280,12 @@
   "https://www.smokeinn.com/Joya-Red-Robusto-5-Pack.html": {
     "price": 25.98,
     "discount": 40,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Joya-de-Nicaragua-Cinco-Decadas-Fundador-5-Pack.html": {
     "price": 75.0,
     "discount": 40,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Kristoff-Nicaragua-Robusto-5-Pack-SKU3843912.html": {
     "price": 27.0,
@@ -360,7 +360,7 @@
   "https://www.smokeinn.com/La-Sirena-Trident-Toro-5-Pack-SKU343362211.html": {
     "price": 31.0,
     "discount": 48,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Los-Statos-Deluxe-Connecticut-Robusto-5-Pack.html": {
     "price": 22.0,
@@ -370,7 +370,7 @@
   "https://www.smokeinn.com/Luciano-Foreign-Affair-Toro-Extra-5-Pack-SKU36895211.html": {
     "price": 29.5,
     "discount": 50,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Macanudo-Cafe-Crystal.html": {
     "price": 79.95,
@@ -390,7 +390,7 @@
   "https://www.smokeinn.com/Mas-Igneus-Ancho-5-Pack-Clearance.html": {
     "price": 33.5,
     "discount": 48,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Mas-Igneus-Toro-5-Pack-SKU3469912.html": {
     "price": 31.95,
@@ -400,27 +400,27 @@
   "https://www.smokeinn.com/Montecristo-Epic-Vintage-12-Blue-No.-2-Torpedo-5-Pack-SKU3214612.html": {
     "price": 55.5,
     "discount": 46,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Nat-Cicco-Elephant-Baby-Jr-5-Pack.html": {
     "price": 61.5,
     "discount": 40,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Nat-Cicco-Elephant-Ear-5-Pack.html": {
     "price": 37.5,
     "discount": 40,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Nat-Cicco-Elephant-Jumbo-Ear-5-Pack.html": {
     "price": 78.5,
     "discount": 40,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Ozgener-Family-Cigars-Pi-Synesthesia-Red-5-Pack-Clearance.html": {
     "price": 39.95,
     "discount": 47,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Partagas-10.html": {
     "price": 85.95,
@@ -460,12 +460,12 @@
   "https://www.smokeinn.com/Romeo-By-Romeo-y-Julieta-Piramides-5-Pack-SKU18610122.html": {
     "price": 42.5,
     "discount": 40,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Romeo-By-Romeo-y-Julieta-Robusto-5-Pack-SKU18610132.html": {
     "price": 37.5,
     "discount": 40,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Room-101-FARCE-Connecticut-Churchill-10-Pack-Promo.html": {
     "price": 91.5,
@@ -570,7 +570,7 @@
   "https://www.smokeinn.com/Sancho-Panza-Original-Robusto-5-Pack-SKU3541812.html": {
     "price": 18.5,
     "discount": 50,
-    "active": false
+    "active": true
   },
   "https://www.smokeinn.com/Smoke-Inn-Challenge-Coin-Holder-7-color-set.html": {
     "price": 16.95,
