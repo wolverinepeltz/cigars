@@ -12,9 +12,9 @@
     "tries": 1
   },
   "cigarplace": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "failed": false,
-    "started": "13:35",
+    "started": "11:46",
     "tries": 1
   },
   "cigarsdaily": {
@@ -36,15 +36,15 @@
     "tries": 1
   },
   "gtcigars": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "failed": false,
-    "started": "13:35",
+    "started": "11:46",
     "tries": 1
   },
   "hilands": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "failed": false,
-    "started": "13:35",
+    "started": "11:46",
     "tries": 1
   },
   "oxfordcigar": {
